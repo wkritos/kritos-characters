@@ -1,0 +1,3396 @@
+{
+ "version": "3.0.0",
+ "characters": {
+  "01-paint-stickman": {
+   "skill_folder": "01_paint-style-tan-stickman",
+   "poses": [
+    {
+     "pose": "welcome",
+     "file": "01-paint-stickman/welcome.webp",
+     "bytes": 33118,
+     "sha256": "5901c2b38c12024ddac5aeab8f0ef558c873f9f5f6530130711e35fb82024a9f"
+    },
+    {
+     "pose": "point-left",
+     "file": "01-paint-stickman/point-left.webp",
+     "bytes": 30308,
+     "sha256": "671fc524533c7a2da43ea39891099cec608b3c63b415f34aed7014f5e9a94d97"
+    },
+    {
+     "pose": "present-right",
+     "file": "01-paint-stickman/present-right.webp",
+     "bytes": 31600,
+     "sha256": "ff71aeb42c61312f17be87a3563d367f6fca5f148044b100fa84ae02f4b42659"
+    },
+    {
+     "pose": "think",
+     "file": "01-paint-stickman/think.webp",
+     "bytes": 26138,
+     "sha256": "0c3857fb8cb6acf6a4f8340beef136bcdd98c2a46c4b3f42f9569e859f3f7729"
+    },
+    {
+     "pose": "compare",
+     "file": "01-paint-stickman/compare.webp",
+     "bytes": 32240,
+     "sha256": "ad8aaea0c417663ff71813dc1b55dd1bec2177d1d7d88c6a0487c46e22ca1eff"
+    },
+    {
+     "pose": "key-idea",
+     "file": "01-paint-stickman/key-idea.webp",
+     "bytes": 31228,
+     "sha256": "ea7a4eda902457f8748003564e0e21b4325d820ca308a9b039556d78ff22036c"
+    },
+    {
+     "pose": "shocked",
+     "file": "01-paint-stickman/shocked.webp",
+     "bytes": 33838,
+     "sha256": "3d6fb6a1eabc6276ffc855b35bb99db3697e783d653434d405df4dc38c87fce5"
+    },
+    {
+     "pose": "warning-stop",
+     "file": "01-paint-stickman/warning-stop.webp",
+     "bytes": 36538,
+     "sha256": "fd124ee48142e558f9b43df392afbdd22c5f85b46251a78a24ce50a5c51fe3a6"
+    },
+    {
+     "pose": "holding-phone",
+     "file": "01-paint-stickman/holding-phone.webp",
+     "bytes": 29836,
+     "sha256": "764c500013aa0120f81b64d9c99a762b4b2d9dad323fd62ac2c7069fa42b299d"
+    },
+    {
+     "pose": "celebrating",
+     "file": "01-paint-stickman/celebrating.webp",
+     "bytes": 39598,
+     "sha256": "8a7d6f58e662459c1e0662765d36f8f69d0ce6a07e4f9b349eb47f14f4e35ad7"
+    },
+    {
+     "pose": "sad-defeated",
+     "file": "01-paint-stickman/sad-defeated.webp",
+     "bytes": 32192,
+     "sha256": "68e0a5d876d40ff02eb2f7f93bc20592f1acaf5031e6b60d5fc2744579342217"
+    },
+    {
+     "pose": "magnifying-glass",
+     "file": "01-paint-stickman/magnifying-glass.webp",
+     "bytes": 38366,
+     "sha256": "1b46e29df47cb9a3012d52b097d56b4889b93d10b0ff2bde0e1a0715883ac2a6"
+    },
+    {
+     "pose": "pointing-up",
+     "file": "01-paint-stickman/pointing-up.webp",
+     "bytes": 34022,
+     "sha256": "2e888d041aaa1b223741f34bef23286829d2856b02a5ead0b4edb9a8ffe34f41"
+    },
+    {
+     "pose": "pointing-down",
+     "file": "01-paint-stickman/pointing-down.webp",
+     "bytes": 36152,
+     "sha256": "011cd85f4a218eb3c4072a70a8d9d96c96cd9f615f52312e81bd926cfa5710c3"
+    },
+    {
+     "pose": "shrugging",
+     "file": "01-paint-stickman/shrugging.webp",
+     "bytes": 35044,
+     "sha256": "d6f0a61dc953fc54f17227310c075cd930d68e832cec1c743b356968f4b5f05f"
+    },
+    {
+     "pose": "facepalm",
+     "file": "01-paint-stickman/facepalm.webp",
+     "bytes": 28974,
+     "sha256": "1085a58037914bec28cd6e5fe43bbdc6fab2828905b535b77188848dd8113661"
+    },
+    {
+     "pose": "thumbs-down",
+     "file": "01-paint-stickman/thumbs-down.webp",
+     "bytes": 32794,
+     "sha256": "f2fbb6fa4703efbb9c72c80e732a1b8e868ed74fe8c9e724313e4da2ed3b6893"
+    },
+    {
+     "pose": "clapping",
+     "file": "01-paint-stickman/clapping.webp",
+     "bytes": 31518,
+     "sha256": "4386935d82a6f4cc8cabac8e53d7c5c94557ed983210ef05ed81badefaf38db5"
+    },
+    {
+     "pose": "praying-please",
+     "file": "01-paint-stickman/praying-please.webp",
+     "bytes": 30754,
+     "sha256": "9a7d30b5b7f04e1d0106d19afbcc19a664133a97e5777c7fe28d1de9883b1c4d"
+    },
+    {
+     "pose": "angry-fist",
+     "file": "01-paint-stickman/angry-fist.webp",
+     "bytes": 39916,
+     "sha256": "ae0afc49a7e428612fd129ddaf8dbcb8e49bde26b283f7064615ec0f357ee8eb"
+    },
+    {
+     "pose": "scared-hiding",
+     "file": "01-paint-stickman/scared-hiding.webp",
+     "bytes": 32672,
+     "sha256": "48831e70ea01a97387a233204b21573764137808f1e53e070edaababb729cb26"
+    },
+    {
+     "pose": "confused-scratch",
+     "file": "01-paint-stickman/confused-scratch.webp",
+     "bytes": 37214,
+     "sha256": "96bdf3cffb6bc45ae6b618b9360102e274acf9deaf625b4287115ac35aa6450b"
+    },
+    {
+     "pose": "idea-lightbulb",
+     "file": "01-paint-stickman/idea-lightbulb.webp",
+     "bytes": 47296,
+     "sha256": "fcf7274ce7962339d68c6f0668717f49b9a4689121442f7737af7d963bd4c1d4"
+    },
+    {
+     "pose": "typing-laptop",
+     "file": "01-paint-stickman/typing-laptop.webp",
+     "bytes": 34334,
+     "sha256": "fd35b91b53ef3fbae52fa96b989f10507ed6a9f6fa02918dec14bf1c9514388d"
+    },
+    {
+     "pose": "holding-money",
+     "file": "01-paint-stickman/holding-money.webp",
+     "bytes": 42276,
+     "sha256": "94759345fa0b36541e99026f1d3f97632c310174df90a41b5727fee2757bd9dd"
+    },
+    {
+     "pose": "holding-key",
+     "file": "01-paint-stickman/holding-key.webp",
+     "bytes": 39190,
+     "sha256": "e2e378aba1f2e08d5eaab63f6239b2cec128b9d6a00ede13f3e11e5d7bdf7876"
+    },
+    {
+     "pose": "holding-shield",
+     "file": "01-paint-stickman/holding-shield.webp",
+     "bytes": 33274,
+     "sha256": "2fdc1226fc1f5d27c07c924951c379c4e8a9d8e73de90a9805c8098015e796c1"
+    },
+    {
+     "pose": "holding-book",
+     "file": "01-paint-stickman/holding-book.webp",
+     "bytes": 31720,
+     "sha256": "f4d2ef31d0bc6d5f719fb18a4258859215e0168e7feb2631937504c1d6f89024"
+    },
+    {
+     "pose": "holding-mic",
+     "file": "01-paint-stickman/holding-mic.webp",
+     "bytes": 32576,
+     "sha256": "1d7c5eaf399618ad9e1587ca96ca6157e4cc0c782e0ca5cd48ea045d185fb2f0"
+    },
+    {
+     "pose": "wearing-headphones",
+     "file": "01-paint-stickman/wearing-headphones.webp",
+     "bytes": 38080,
+     "sha256": "4ac5bb71c6ef29c062499d8d7fbcc793fc7771f629c093e86853c4f8e3aaae6f"
+    },
+    {
+     "pose": "drinking-coffee",
+     "file": "01-paint-stickman/drinking-coffee.webp",
+     "bytes": 37326,
+     "sha256": "2a176e52e87cbc8293695a538738a519b63237cc657f6fdb19962c895c21f86a"
+    },
+    {
+     "pose": "sleeping",
+     "file": "01-paint-stickman/sleeping.webp",
+     "bytes": 38230,
+     "sha256": "097a0cf1d7774db801b622468c6e23c3caebc4f269494f4b6d27eba26824eb44"
+    },
+    {
+     "pose": "running",
+     "file": "01-paint-stickman/running.webp",
+     "bytes": 34642,
+     "sha256": "b03dd6cb62230ebd331bf084301b0fa2b6d8c529a6aba4ed2a21dac544cb3058"
+    },
+    {
+     "pose": "jumping",
+     "file": "01-paint-stickman/jumping.webp",
+     "bytes": 39736,
+     "sha256": "6ed0da996e7fbc2e7a5514db667d98df15df5b2557e47bd9a3136959f3daa8e5"
+    },
+    {
+     "pose": "arms-crossed",
+     "file": "01-paint-stickman/arms-crossed.webp",
+     "bytes": 26510,
+     "sha256": "8cb541929c19e246664f04df0cb49405fd51e33d7356ee178c24cd892ba1405a"
+    },
+    {
+     "pose": "hands-on-hips",
+     "file": "01-paint-stickman/hands-on-hips.webp",
+     "bytes": 34012,
+     "sha256": "2b5802457a40bfa3f1483f1172b9b2bdc4c08f8a04b842e38cd133c73b1d1ec3"
+    },
+    {
+     "pose": "bowing",
+     "file": "01-paint-stickman/bowing.webp",
+     "bytes": 31098,
+     "sha256": "7d276e0854225256ada07ce8f6ad803bb61fa37c52710f988822cad7396cf704"
+    },
+    {
+     "pose": "waving-goodbye",
+     "file": "01-paint-stickman/waving-goodbye.webp",
+     "bytes": 34374,
+     "sha256": "b82169bf2b6bdad57957b1104b9fa4e6af0a6a3433c09d288afe72615de2cf2c"
+    },
+    {
+     "pose": "counting-fingers",
+     "file": "01-paint-stickman/counting-fingers.webp",
+     "bytes": 31176,
+     "sha256": "900345dc30f19a6c435ca7a3e3afe28bcdfd741982efe51d17a6e7098bcb7d2d"
+    },
+    {
+     "pose": "whispering",
+     "file": "01-paint-stickman/whispering.webp",
+     "bytes": 31868,
+     "sha256": "d3f7be98816bea8daf7ce0388c2a44618f7636f7d83a51d8206e3b819d7cc438"
+    },
+    {
+     "pose": "shouting-megaphone",
+     "file": "01-paint-stickman/shouting-megaphone.webp",
+     "bytes": 41624,
+     "sha256": "b6bc77931bd5ae9efef494fd77562738a50ea455449d5c4543c5a3c641bb8675"
+    },
+    {
+     "pose": "binoculars",
+     "file": "01-paint-stickman/binoculars.webp",
+     "bytes": 31954,
+     "sha256": "81f48c7d6869b9d17e63817ee94cf76e672e9ba82fba2fe880d065c312657925"
+    },
+    {
+     "pose": "holding-umbrella",
+     "file": "01-paint-stickman/holding-umbrella.webp",
+     "bytes": 38928,
+     "sha256": "764fbef5650c34b78c18e43d46285687cbb50f0d4102b7a7c2b434b3a2161f3f"
+    },
+    {
+     "pose": "carrying-box",
+     "file": "01-paint-stickman/carrying-box.webp",
+     "bytes": 30980,
+     "sha256": "40163fc50392f3a3a07be199b17b16756272e04928ef260e06dbe1139958fc4e"
+    },
+    {
+     "pose": "pointing-at-screen",
+     "file": "01-paint-stickman/pointing-at-screen.webp",
+     "bytes": 45812,
+     "sha256": "796e16601218addbea0b2106d005bf87bce421474262e930bd217829fb6d9c56"
+    },
+    {
+     "pose": "holding-credit-card",
+     "file": "01-paint-stickman/holding-credit-card.webp",
+     "bytes": 34258,
+     "sha256": "366ca7e285cf248f877c07a7172c10f23c75913c5289191e822d5f791f7455f5"
+    },
+    {
+     "pose": "holding-clock",
+     "file": "01-paint-stickman/holding-clock.webp",
+     "bytes": 31860,
+     "sha256": "06545f4e67e13958869b1c11a9ff49d133b882e64700daf40365f078894e79fc"
+    },
+    {
+     "pose": "holding-checkmark",
+     "file": "01-paint-stickman/holding-checkmark.webp",
+     "bytes": 38100,
+     "sha256": "77f6d472c8da7139b68714c1026d7ee0f1c68a41bfecc28faf10f3b402e0e5ff"
+    },
+    {
+     "pose": "holding-x-sign",
+     "file": "01-paint-stickman/holding-x-sign.webp",
+     "bytes": 44410,
+     "sha256": "afc90aa9582bec7769f215c8b89cf583ba81111279bcec5a8bf1cd26f1251e3f"
+    },
+    {
+     "pose": "sitting-thinking",
+     "file": "01-paint-stickman/sitting-thinking.webp",
+     "bytes": 41150,
+     "sha256": "a66d477ec21a7c85a135ea91e712a3a724802bd7e6c24944f565f1ae50ff2227"
+    }
+   ],
+   "pose_count": 50,
+   "png_bytes": 7766845,
+   "webp_bytes": 1750854
+  },
+  "02-professor-einstein": {
+   "skill_folder": "02_professor-einstein",
+   "poses": [
+    {
+     "pose": "welcome",
+     "file": "02-professor-einstein/welcome.webp",
+     "bytes": 42202,
+     "sha256": "44cb369f8343c49abe69a292259603f17ffc968c0dbde7fea7a0b865a83c02bf"
+    },
+    {
+     "pose": "point-left",
+     "file": "02-professor-einstein/point-left.webp",
+     "bytes": 40298,
+     "sha256": "8a25440bf7b7328b79c249413e89bef5f213ec6d06003d93bea109d639fe8774"
+    },
+    {
+     "pose": "present-right",
+     "file": "02-professor-einstein/present-right.webp",
+     "bytes": 40178,
+     "sha256": "6eb5a16226ba87947155827bd2c06f2eb5d29f332bb182cfde9c2ac96f381b80"
+    },
+    {
+     "pose": "think",
+     "file": "02-professor-einstein/think.webp",
+     "bytes": 34922,
+     "sha256": "1dedfe5fb8c97912b32dbd74292477c5b5c12704783a7fe61f0d2f680cdb836b"
+    },
+    {
+     "pose": "compare",
+     "file": "02-professor-einstein/compare.webp",
+     "bytes": 42134,
+     "sha256": "e73939fc07187ea182cb341a089d480130fcc901d2eef4c53f32f5d4936752e3"
+    },
+    {
+     "pose": "atom-model",
+     "file": "02-professor-einstein/atom-model.webp",
+     "bytes": 51220,
+     "sha256": "2d5982b5e5ac8aba46aaaa0bdccb0c4a86f5bd5a2a7f4b0015f21cc1822a3c99"
+    },
+    {
+     "pose": "shocked",
+     "file": "02-professor-einstein/shocked.webp",
+     "bytes": 41452,
+     "sha256": "88796e0c3faa703e284ab9ae796ef007708e6a9f5deff22fb20f5684d90ed36f"
+    },
+    {
+     "pose": "warning-stop",
+     "file": "02-professor-einstein/warning-stop.webp",
+     "bytes": 43736,
+     "sha256": "305fc9f458b14f23924e9798c412c7092fa7e5abe8c312e12a28e12f79151f98"
+    },
+    {
+     "pose": "holding-phone",
+     "file": "02-professor-einstein/holding-phone.webp",
+     "bytes": 43502,
+     "sha256": "e126f7d9f6d6240ea4b5421994326c02ac25eea2b616e23d39987dcf7274f8db"
+    },
+    {
+     "pose": "celebrating",
+     "file": "02-professor-einstein/celebrating.webp",
+     "bytes": 47130,
+     "sha256": "2982dd4633c831c11ed940c110269db00ecffb75a342c297672e043c22bbf06f"
+    },
+    {
+     "pose": "sad-defeated",
+     "file": "02-professor-einstein/sad-defeated.webp",
+     "bytes": 39632,
+     "sha256": "bd9ac81809b591996f16ab968956e803d4033cff49c5fa5527e6ce4781e83988"
+    },
+    {
+     "pose": "magnifying-glass",
+     "file": "02-professor-einstein/magnifying-glass.webp",
+     "bytes": 44116,
+     "sha256": "2b5bf64a94aac0152303c2e43aa316eb5553ce5eb472cb8c710e72841e3bc25a"
+    },
+    {
+     "pose": "pointing-up",
+     "file": "02-professor-einstein/pointing-up.webp",
+     "bytes": 44240,
+     "sha256": "dff3d260ac1c8f39b142e243981d3fa6403d8cc7724d2e975e74022bc83cc2b4"
+    },
+    {
+     "pose": "pointing-down",
+     "file": "02-professor-einstein/pointing-down.webp",
+     "bytes": 42478,
+     "sha256": "22fc26457422db94394f79c7d31b5faf146b5e2d8dcd75347a4c8b7c55defdd7"
+    },
+    {
+     "pose": "shrugging",
+     "file": "02-professor-einstein/shrugging.webp",
+     "bytes": 44680,
+     "sha256": "5a6e35cb41c14f63b0b3d69efcdfda71d980f3a444a205429bb4977de3346424"
+    },
+    {
+     "pose": "facepalm",
+     "file": "02-professor-einstein/facepalm.webp",
+     "bytes": 36566,
+     "sha256": "af9a9f0abbd3cddc1ac38b403a302c0c34dc7df39416aba637084bd80110a00c"
+    },
+    {
+     "pose": "thumbs-down",
+     "file": "02-professor-einstein/thumbs-down.webp",
+     "bytes": 41240,
+     "sha256": "7c47111daa9f21c076f3b7ab7fd27b1c8165354cb2b71492004ebda15dcac4d7"
+    },
+    {
+     "pose": "clapping",
+     "file": "02-professor-einstein/clapping.webp",
+     "bytes": 40590,
+     "sha256": "6f9f94c5b8be3b5353cc7ed0e4d50a04e140017057f1fd9cd98b53dcc232e92a"
+    },
+    {
+     "pose": "praying-please",
+     "file": "02-professor-einstein/praying-please.webp",
+     "bytes": 40440,
+     "sha256": "b0792e196c6ffedce41c3c896922d4b0182633f644579c5097528ed1d074cad5"
+    },
+    {
+     "pose": "angry-fist",
+     "file": "02-professor-einstein/angry-fist.webp",
+     "bytes": 48832,
+     "sha256": "33623ea2e24525e1c4c52810f6db2c042b09613118fe80314c4f3d7bcf918cd1"
+    },
+    {
+     "pose": "scared-hiding",
+     "file": "02-professor-einstein/scared-hiding.webp",
+     "bytes": 40848,
+     "sha256": "68cd4f76cc9d55ba0b73000779f8363c40834616e16b10bc1e614efd136f508c"
+    },
+    {
+     "pose": "confused-scratch",
+     "file": "02-professor-einstein/confused-scratch.webp",
+     "bytes": 40910,
+     "sha256": "662fe6075d8ef437b029cb66e0287941138a1b1b4ad0d0936bece8c21b36e41d"
+    },
+    {
+     "pose": "idea-lightbulb",
+     "file": "02-professor-einstein/idea-lightbulb.webp",
+     "bytes": 49214,
+     "sha256": "3f6d03b64c69354da62838ea75f2ec57a7374b039a64513bb740cfd7c5f09419"
+    },
+    {
+     "pose": "typing-laptop",
+     "file": "02-professor-einstein/typing-laptop.webp",
+     "bytes": 42038,
+     "sha256": "845c25b3403c83242565dbe6e8abf0ddd4cac88a080fce78fb296887e2ff69fd"
+    },
+    {
+     "pose": "holding-money",
+     "file": "02-professor-einstein/holding-money.webp",
+     "bytes": 52150,
+     "sha256": "d39df4df16f8f42e2df0527db2227fabe5b7d8b9aeb92ad3b890e46dbed30d90"
+    },
+    {
+     "pose": "holding-key",
+     "file": "02-professor-einstein/holding-key.webp",
+     "bytes": 46450,
+     "sha256": "ce4c62208f9ec0930b6f4c9f7ecbf02afebcb93899240099d92b32b0794a79e1"
+    },
+    {
+     "pose": "holding-shield",
+     "file": "02-professor-einstein/holding-shield.webp",
+     "bytes": 43840,
+     "sha256": "c5dfda12f543c4ac47e2966107199c848a4e5a746947ef8c1737046d93e6751b"
+    },
+    {
+     "pose": "holding-book",
+     "file": "02-professor-einstein/holding-book.webp",
+     "bytes": 42400,
+     "sha256": "23caa82595af591e6806f67f8f93df1f47807f09fba76035c8dfbd9aa569f2a5"
+    },
+    {
+     "pose": "holding-mic",
+     "file": "02-professor-einstein/holding-mic.webp",
+     "bytes": 44070,
+     "sha256": "005edbba5d2138add1a0644d2339aac983fa83e49ed9759fdd668440aef48f76"
+    },
+    {
+     "pose": "wearing-headphones",
+     "file": "02-professor-einstein/wearing-headphones.webp",
+     "bytes": 40674,
+     "sha256": "acb191fefc4954fb8a83b94f4dc9a41a26197548e5d150a388a14bd79b3837b2"
+    },
+    {
+     "pose": "drinking-coffee",
+     "file": "02-professor-einstein/drinking-coffee.webp",
+     "bytes": 40264,
+     "sha256": "494c201d2959212b11257e4a1ae7f04be775f10249cce769b2fceb1f296dbb83"
+    },
+    {
+     "pose": "sleeping",
+     "file": "02-professor-einstein/sleeping.webp",
+     "bytes": 42042,
+     "sha256": "2b43e7149e8d462e9f085b61d19ba5f2e58da1c399b7bd2e4afc51103abc857d"
+    },
+    {
+     "pose": "running",
+     "file": "02-professor-einstein/running.webp",
+     "bytes": 46660,
+     "sha256": "1638a09109a407378927b50d643c962c04cb7f89b3cb27da85e72a55db39ddbe"
+    },
+    {
+     "pose": "jumping",
+     "file": "02-professor-einstein/jumping.webp",
+     "bytes": 47682,
+     "sha256": "d8bd09ffbc5f841c0daec743622651a0d9fa4f0797621a984ccd2cdce2664e0b"
+    },
+    {
+     "pose": "arms-crossed",
+     "file": "02-professor-einstein/arms-crossed.webp",
+     "bytes": 35912,
+     "sha256": "cce0ff58c208f0853107d89adaf74ada697e647a6c8a51ab5085af3c31c183b0"
+    },
+    {
+     "pose": "hands-on-hips",
+     "file": "02-professor-einstein/hands-on-hips.webp",
+     "bytes": 42850,
+     "sha256": "73acb5ab714385419237b7e78cd4a24d0b217e100f832eb7b87310837d953960"
+    },
+    {
+     "pose": "bowing",
+     "file": "02-professor-einstein/bowing.webp",
+     "bytes": 39892,
+     "sha256": "b90eb16aa68cd7b1b9e6fc9213b9106c7ef483161509c7199210e340521006b3"
+    },
+    {
+     "pose": "waving-goodbye",
+     "file": "02-professor-einstein/waving-goodbye.webp",
+     "bytes": 44618,
+     "sha256": "e789fc2d112df9a9383fb0e4a577a7aa9f83913241d4038a86db9c6b3b0a3a51"
+    },
+    {
+     "pose": "counting-fingers",
+     "file": "02-professor-einstein/counting-fingers.webp",
+     "bytes": 42890,
+     "sha256": "5aaba096ce4d86605002d1eaa6d79347b52d5338558bb79ffcba1e945f194f9b"
+    },
+    {
+     "pose": "whispering",
+     "file": "02-professor-einstein/whispering.webp",
+     "bytes": 41726,
+     "sha256": "74e3c1492e3420a6b8a3f9bdec6e48d958023f4dd833b3893aa263b61b3c99de"
+    },
+    {
+     "pose": "shouting-megaphone",
+     "file": "02-professor-einstein/shouting-megaphone.webp",
+     "bytes": 43850,
+     "sha256": "231d9980e20a5177408d67f2e3a3b1772426c62c1e59b18cb466db93bd18b451"
+    },
+    {
+     "pose": "binoculars",
+     "file": "02-professor-einstein/binoculars.webp",
+     "bytes": 38564,
+     "sha256": "96c99cb8caa1d8be8347417cff53a873542c4d197de7285cc79f2df34e137c17"
+    },
+    {
+     "pose": "holding-umbrella",
+     "file": "02-professor-einstein/holding-umbrella.webp",
+     "bytes": 46336,
+     "sha256": "a48e9a06bde704169a597a705764780fd5de3eacedda42e726e12518ce829409"
+    },
+    {
+     "pose": "carrying-box",
+     "file": "02-professor-einstein/carrying-box.webp",
+     "bytes": 37426,
+     "sha256": "a61746494f849d5f82c7aa7bf2979a69c215514a478fb349cc736e1183c1976c"
+    },
+    {
+     "pose": "pointing-at-screen",
+     "file": "02-professor-einstein/pointing-at-screen.webp",
+     "bytes": 46136,
+     "sha256": "45cf2125fb8770b8cc1f44d01442f3f81538de0a82f8e2af5c877ee51cfcadf1"
+    },
+    {
+     "pose": "holding-credit-card",
+     "file": "02-professor-einstein/holding-credit-card.webp",
+     "bytes": 45248,
+     "sha256": "b36399c6d2831b6738a5d9b5e354d6a01be088cb829f866b66c6149ef183f591"
+    },
+    {
+     "pose": "holding-clock",
+     "file": "02-professor-einstein/holding-clock.webp",
+     "bytes": 40930,
+     "sha256": "a5930de6ed1f3e6a89ed94a2b44cbbcf762d4f813dffaf3f6f9ccdb7a5e182bd"
+    },
+    {
+     "pose": "holding-checkmark",
+     "file": "02-professor-einstein/holding-checkmark.webp",
+     "bytes": 42950,
+     "sha256": "16bad0d108b56d31cf0ae736134c6b704a7d42e2aa69ab2d22158927a1491d69"
+    },
+    {
+     "pose": "holding-x-sign",
+     "file": "02-professor-einstein/holding-x-sign.webp",
+     "bytes": 49704,
+     "sha256": "6f061a6b198e6291719a9ab1a285bfe0c7a0105e9940f55a3acbe47ce43d0aa6"
+    },
+    {
+     "pose": "sitting-thinking",
+     "file": "02-professor-einstein/sitting-thinking.webp",
+     "bytes": 51984,
+     "sha256": "26db52471ea6ecf5e12160a2800178411c7cf6f19daa6a98488af772297b62a5"
+    }
+   ],
+   "pose_count": 50,
+   "png_bytes": 9635483,
+   "webp_bytes": 2159846
+  },
+  "03-casual-pointer": {
+   "skill_folder": "03_casual-cartoon-guy",
+   "poses": [
+    {
+     "pose": "welcome",
+     "file": "03-casual-pointer/welcome.webp",
+     "bytes": 43736,
+     "sha256": "0848e7ff049eb8bcd05f729538d4ab76201caa4a617933d5d0683d2713a04c15"
+    },
+    {
+     "pose": "point-left",
+     "file": "03-casual-pointer/point-left.webp",
+     "bytes": 44560,
+     "sha256": "395124f0bc31d3fbd99ca7ff872a1638531d7ce8572c75056ae831ee96df9ac9"
+    },
+    {
+     "pose": "present-right",
+     "file": "03-casual-pointer/present-right.webp",
+     "bytes": 43530,
+     "sha256": "db44311edf96ce2eda08f20f505f97e977a5a30766f7b02fc49322f288967d09"
+    },
+    {
+     "pose": "think",
+     "file": "03-casual-pointer/think.webp",
+     "bytes": 38406,
+     "sha256": "87d8a1dcdbbe17f1e3c9853cb5fb9de48519da5cf10ae177934b47f681cc1e4e"
+    },
+    {
+     "pose": "compare",
+     "file": "03-casual-pointer/compare.webp",
+     "bytes": 48350,
+     "sha256": "7185efad374ae2379a094d2df7d42b85003c4b939a7bbb83eb49560c5a47fe6f"
+    },
+    {
+     "pose": "phone-demo",
+     "file": "03-casual-pointer/phone-demo.webp",
+     "bytes": 44350,
+     "sha256": "e7fb2131c47fed11420d3f7ed30838ae9e160e0003e6a81d2a86b2c6ca2b33bf"
+    },
+    {
+     "pose": "shocked",
+     "file": "03-casual-pointer/shocked.webp",
+     "bytes": 39294,
+     "sha256": "31973f2e59e68751e79f5eb270dabdff6839034565785c2c4ecf2ada2ae2582c"
+    },
+    {
+     "pose": "warning-stop",
+     "file": "03-casual-pointer/warning-stop.webp",
+     "bytes": 43462,
+     "sha256": "b0184f66dd62cd15514acab10459906aa0a4af5fded90d9962c44bab758f54e5"
+    },
+    {
+     "pose": "holding-phone",
+     "file": "03-casual-pointer/holding-phone.webp",
+     "bytes": 40682,
+     "sha256": "53b19f876442f2e063413f13b8f17693a61d518aca47002cc196868f85546506"
+    },
+    {
+     "pose": "celebrating",
+     "file": "03-casual-pointer/celebrating.webp",
+     "bytes": 46408,
+     "sha256": "870733884638f360c4baa9f7d3496351faa0dfef233062ebe6715242497bf717"
+    },
+    {
+     "pose": "sad-defeated",
+     "file": "03-casual-pointer/sad-defeated.webp",
+     "bytes": 36368,
+     "sha256": "12b1006391520e66b5ed732eef265f504015e9bec85bbed1b1badeb5953caa99"
+    },
+    {
+     "pose": "magnifying-glass",
+     "file": "03-casual-pointer/magnifying-glass.webp",
+     "bytes": 41952,
+     "sha256": "2255f4efa6f3ee6326fb47224236cd65e0cc81da4753d6e73e9ed70f92dd14ec"
+    },
+    {
+     "pose": "pointing-up",
+     "file": "03-casual-pointer/pointing-up.webp",
+     "bytes": 38682,
+     "sha256": "ac087f9e7e05924506d202ebf1428b282539087cc142d0f8bc35995ca03cfd00"
+    },
+    {
+     "pose": "pointing-down",
+     "file": "03-casual-pointer/pointing-down.webp",
+     "bytes": 37528,
+     "sha256": "c19b2e27de1b786f5441a3ffe4ad20daf6652ada90d5bcd388b1d93e01aef105"
+    },
+    {
+     "pose": "shrugging",
+     "file": "03-casual-pointer/shrugging.webp",
+     "bytes": 41182,
+     "sha256": "6651b992045cec028a826ccdb8b2a43eb3d382b6ae187ce5a1b4e6c59f79d02d"
+    },
+    {
+     "pose": "facepalm",
+     "file": "03-casual-pointer/facepalm.webp",
+     "bytes": 35628,
+     "sha256": "c15dbcdf1cf20b6c0e1015ffdbfc5b320320025ba4010d1bbb3e06c6d1858a97"
+    },
+    {
+     "pose": "thumbs-down",
+     "file": "03-casual-pointer/thumbs-down.webp",
+     "bytes": 37530,
+     "sha256": "409ab134a298f02ba1ec8623b3eaf06a036a2537a24395060b85353993f969b9"
+    },
+    {
+     "pose": "clapping",
+     "file": "03-casual-pointer/clapping.webp",
+     "bytes": 36470,
+     "sha256": "469493ad236d585f4a28eb52ef0897302dc9c6a9906c89e17d06e07b3374eb7e"
+    },
+    {
+     "pose": "praying-please",
+     "file": "03-casual-pointer/praying-please.webp",
+     "bytes": 38406,
+     "sha256": "1a90a4eca3fc85b056c75391a2cabd063dbe25d64a7fe13dbf64797fd71385be"
+    },
+    {
+     "pose": "angry-fist",
+     "file": "03-casual-pointer/angry-fist.webp",
+     "bytes": 46730,
+     "sha256": "7c832d02d11995b511fa135174bb32c0c56143fc0d392a9617104130340b973b"
+    },
+    {
+     "pose": "scared-hiding",
+     "file": "03-casual-pointer/scared-hiding.webp",
+     "bytes": 37216,
+     "sha256": "b87bc333e11d3f18ae22c69cf2f175fb672bffcb6b6187351fc1be868d836b48"
+    },
+    {
+     "pose": "confused-scratch",
+     "file": "03-casual-pointer/confused-scratch.webp",
+     "bytes": 38942,
+     "sha256": "307ce7d756e598872866bb78ff6fe6333c1bb96e50478cfc3c66f66ce82e6290"
+    },
+    {
+     "pose": "idea-lightbulb",
+     "file": "03-casual-pointer/idea-lightbulb.webp",
+     "bytes": 52090,
+     "sha256": "2962b933656a97cd09422ec7c998752dc346e7a99cdf1538fab3838dfff6d7cd"
+    },
+    {
+     "pose": "typing-laptop",
+     "file": "03-casual-pointer/typing-laptop.webp",
+     "bytes": 40518,
+     "sha256": "0de75943e60e549cc21e2e16a5a5223f90237827d95774ccddba71806b16b450"
+    },
+    {
+     "pose": "holding-money",
+     "file": "03-casual-pointer/holding-money.webp",
+     "bytes": 42628,
+     "sha256": "9ee348bdae66ab71303327234fb6852ef9ddd11e1347c31c131331753de58adc"
+    },
+    {
+     "pose": "holding-key",
+     "file": "03-casual-pointer/holding-key.webp",
+     "bytes": 44692,
+     "sha256": "704687cd0900f9452aec8c4ff2c9f47e756574230544d4aee06ac3e9cdf193dc"
+    },
+    {
+     "pose": "holding-shield",
+     "file": "03-casual-pointer/holding-shield.webp",
+     "bytes": 41632,
+     "sha256": "34e70ba73afc88e091d5a3148ddebc79a225a2f0ab5602c09e0ee3617632df70"
+    },
+    {
+     "pose": "holding-book",
+     "file": "03-casual-pointer/holding-book.webp",
+     "bytes": 39470,
+     "sha256": "7678761a9e074766b3cfc04cd9357696ae571f38412d05d9f23c3d8b9deba6bf"
+    },
+    {
+     "pose": "holding-mic",
+     "file": "03-casual-pointer/holding-mic.webp",
+     "bytes": 40314,
+     "sha256": "ad8d5fd753d900b90ab6d41b6d8179dbab627259033e2da5a5839efe1fc27845"
+    },
+    {
+     "pose": "wearing-headphones",
+     "file": "03-casual-pointer/wearing-headphones.webp",
+     "bytes": 39374,
+     "sha256": "47cc363da68ef38388b1847104e5c171bb093a1a79310c1cc6335c29081e3fa1"
+    },
+    {
+     "pose": "drinking-coffee",
+     "file": "03-casual-pointer/drinking-coffee.webp",
+     "bytes": 38078,
+     "sha256": "cdba5c5bdb7dc5a2582bb3cac3a65cd8a3a0ea036392916a9b72e9a2cb9fe169"
+    },
+    {
+     "pose": "sleeping",
+     "file": "03-casual-pointer/sleeping.webp",
+     "bytes": 35458,
+     "sha256": "666004fafef0762b25abab32d2fb239ac276c3df86b08d67184eb2fc39ae73af"
+    },
+    {
+     "pose": "running",
+     "file": "03-casual-pointer/running.webp",
+     "bytes": 42774,
+     "sha256": "74f50cabc24b9b6f127dccb2c8437d6af87f9bb5fcad8ce8e782f7b5757b4560"
+    },
+    {
+     "pose": "jumping",
+     "file": "03-casual-pointer/jumping.webp",
+     "bytes": 46400,
+     "sha256": "51005a4d37499808b6723dfeae1004ef8952c9b4703f7bec2395f61f7ad28f20"
+    },
+    {
+     "pose": "arms-crossed",
+     "file": "03-casual-pointer/arms-crossed.webp",
+     "bytes": 36554,
+     "sha256": "50058dfd130b3d5a14a4791a3ef4c6ebfcf8b255ca6cd7e8ed199167525bf964"
+    },
+    {
+     "pose": "hands-on-hips",
+     "file": "03-casual-pointer/hands-on-hips.webp",
+     "bytes": 39492,
+     "sha256": "6d92b1fb1901b7df7ee00b21ec00c2486df37e1c49d38e43ea452483d3ac50e6"
+    },
+    {
+     "pose": "bowing",
+     "file": "03-casual-pointer/bowing.webp",
+     "bytes": 34122,
+     "sha256": "a194e3d0cda4e56475d9203a1012691321c649909adaac8d2cf8f5dfafc54ebb"
+    },
+    {
+     "pose": "waving-goodbye",
+     "file": "03-casual-pointer/waving-goodbye.webp",
+     "bytes": 39536,
+     "sha256": "56e5dd5eb062cbb4feced92b00970e63288a50811b3f9b32f1676c8fb3b961d9"
+    },
+    {
+     "pose": "counting-fingers",
+     "file": "03-casual-pointer/counting-fingers.webp",
+     "bytes": 39110,
+     "sha256": "0d6335cb230edafcad12ac1eaf2e7fbdebf2aab1e809999147e26032dbbb54f0"
+    },
+    {
+     "pose": "whispering",
+     "file": "03-casual-pointer/whispering.webp",
+     "bytes": 35780,
+     "sha256": "5ae304895f4b562c6259068db88b28647494e87b97fdb1ab81f04ebc5e29b7e1"
+    },
+    {
+     "pose": "shouting-megaphone",
+     "file": "03-casual-pointer/shouting-megaphone.webp",
+     "bytes": 50266,
+     "sha256": "b6fef341ca58e6fd2ae446d98e788022563a5ce5c2c5ae20a312d310c0533182"
+    },
+    {
+     "pose": "binoculars",
+     "file": "03-casual-pointer/binoculars.webp",
+     "bytes": 39428,
+     "sha256": "c98bee59308fde284a0ac57926f7966504e80e0ec3ed365658cc87cca8e9e06d"
+    },
+    {
+     "pose": "holding-umbrella",
+     "file": "03-casual-pointer/holding-umbrella.webp",
+     "bytes": 43284,
+     "sha256": "b3d26528eaeb2965eecafa4db253505f4bcd97a410bc208afa907edf59da9d72"
+    },
+    {
+     "pose": "carrying-box",
+     "file": "03-casual-pointer/carrying-box.webp",
+     "bytes": 35566,
+     "sha256": "75c28259cf0d0bac8f7e938aa5e7833af2ec34ec4584b86692dd0fc0a805ad28"
+    },
+    {
+     "pose": "pointing-at-screen",
+     "file": "03-casual-pointer/pointing-at-screen.webp",
+     "bytes": 40936,
+     "sha256": "c8c6f8b07bb610e10855354e55b96f2b9c238060a0b72cb576f84d9aed5cfa8d"
+    },
+    {
+     "pose": "holding-credit-card",
+     "file": "03-casual-pointer/holding-credit-card.webp",
+     "bytes": 39664,
+     "sha256": "769a2e084a5a0fea70506970ce522189a1a698e1d79137bdf91a6796f777580e"
+    },
+    {
+     "pose": "holding-clock",
+     "file": "03-casual-pointer/holding-clock.webp",
+     "bytes": 37910,
+     "sha256": "d4eb8f0e7aaaf1dfb362874a57578a71502101a3ca4093f5d61d1c876b055252"
+    },
+    {
+     "pose": "holding-checkmark",
+     "file": "03-casual-pointer/holding-checkmark.webp",
+     "bytes": 37888,
+     "sha256": "68b19e74ba86a507432ec38ea54b789e4069ed7f85e12637c28ebe396187ec71"
+    },
+    {
+     "pose": "holding-x-sign",
+     "file": "03-casual-pointer/holding-x-sign.webp",
+     "bytes": 36490,
+     "sha256": "87d963a373432d41ebef97a4d1b1d79fa810eebf399e0ebe34c7b491964b4a9b"
+    },
+    {
+     "pose": "sitting-thinking",
+     "file": "03-casual-pointer/sitting-thinking.webp",
+     "bytes": 31372,
+     "sha256": "fae671cac8d81da0be0b31d3f0c598abef04d5710f95439676a1eab24ba6998c"
+    }
+   ],
+   "pose_count": 50,
+   "png_bytes": 9767233,
+   "webp_bytes": 2020238
+  },
+  "04-noir-suit": {
+   "skill_folder": "04_noir-executive",
+   "poses": [
+    {
+     "pose": "welcome",
+     "file": "04-noir-suit/welcome.webp",
+     "bytes": 36510,
+     "sha256": "bbbee2b90c491c728d06a1fc2aceb3a99339a155b7e4beb1162f107f34fa8c9f"
+    },
+    {
+     "pose": "point-left",
+     "file": "04-noir-suit/point-left.webp",
+     "bytes": 31432,
+     "sha256": "4cb5d9e521fac4895de9822b3ee8a3f29a7012f1be1d1c033c985c6f8f98691a"
+    },
+    {
+     "pose": "present-right",
+     "file": "04-noir-suit/present-right.webp",
+     "bytes": 33372,
+     "sha256": "ee799d0c41f63224f9b60a28fbe57c5ae537a1b30fdc0fd73eceec80d746b8b0"
+    },
+    {
+     "pose": "think",
+     "file": "04-noir-suit/think.webp",
+     "bytes": 27788,
+     "sha256": "ee1cb943babbf372bdf1c3b76e9257bfaa76e084f006bd2e11e89c396ff84629"
+    },
+    {
+     "pose": "compare",
+     "file": "04-noir-suit/compare.webp",
+     "bytes": 33812,
+     "sha256": "7b249a6b7d8490f40b798aee2f16722339a6837c2e73396967a4f17986a30ffe"
+    },
+    {
+     "pose": "strategy",
+     "file": "04-noir-suit/strategy.webp",
+     "bytes": 33288,
+     "sha256": "0dd9b775dc3f7c239b778c36e876832f4032ae8134399269442081ec06f20e32"
+    },
+    {
+     "pose": "shocked",
+     "file": "04-noir-suit/shocked.webp",
+     "bytes": 23626,
+     "sha256": "1bde2bb9a32f6c1db779b6f6117ade82326f3cc087a556329810bcd3f587a6ac"
+    },
+    {
+     "pose": "warning-stop",
+     "file": "04-noir-suit/warning-stop.webp",
+     "bytes": 26798,
+     "sha256": "117fb943b844007a0740562b33996e09715939680c62af46ad559aa287daecd8"
+    },
+    {
+     "pose": "holding-phone",
+     "file": "04-noir-suit/holding-phone.webp",
+     "bytes": 27414,
+     "sha256": "9a278356396be6c3ea24ef99a3bfe2e5edbb3aeca83a935e84fff34e29769d70"
+    },
+    {
+     "pose": "celebrating",
+     "file": "04-noir-suit/celebrating.webp",
+     "bytes": 26488,
+     "sha256": "2a17e266d2cb5f9628b937776f3d5d8b001c1ef42640fb3a56e22062be07ae06"
+    },
+    {
+     "pose": "sad-defeated",
+     "file": "04-noir-suit/sad-defeated.webp",
+     "bytes": 23368,
+     "sha256": "0816ecc3d544a71b4c88a3e1a00745d42a90cc0a683a02347293cc958a8780fa"
+    },
+    {
+     "pose": "magnifying-glass",
+     "file": "04-noir-suit/magnifying-glass.webp",
+     "bytes": 27144,
+     "sha256": "797571c436e87d264d9b60a44657e61ffa53471065828cca344277a37ed05918"
+    },
+    {
+     "pose": "pointing-up",
+     "file": "04-noir-suit/pointing-up.webp",
+     "bytes": 29068,
+     "sha256": "346f79660448674c07df2a237738e3bd3c413e59061cf355ab17f994d7da2943"
+    },
+    {
+     "pose": "pointing-down",
+     "file": "04-noir-suit/pointing-down.webp",
+     "bytes": 31546,
+     "sha256": "9f7fd9c67004313e76e157b217be6544c4731c8c8d12983ea0e479b708862992"
+    },
+    {
+     "pose": "shrugging",
+     "file": "04-noir-suit/shrugging.webp",
+     "bytes": 32368,
+     "sha256": "b13c7d2258a993693b74e3d845f0eb69eb2519de798b352d600dab6694167715"
+    },
+    {
+     "pose": "facepalm",
+     "file": "04-noir-suit/facepalm.webp",
+     "bytes": 27788,
+     "sha256": "b75a56b0f4f4d10906e96ccbf0c0a3ab3d0d7e08f5298a3728cd758e2dbd8c71"
+    },
+    {
+     "pose": "thumbs-down",
+     "file": "04-noir-suit/thumbs-down.webp",
+     "bytes": 30592,
+     "sha256": "2e1407993524cb96e681b6f493c511226b1cddc4dc8cbf13c6efa81e46b277eb"
+    },
+    {
+     "pose": "clapping",
+     "file": "04-noir-suit/clapping.webp",
+     "bytes": 27740,
+     "sha256": "72cf7c7c60e55144a6012508caec2614f7fc5396ddf9c0e89a3ae756d3fa6cc2"
+    },
+    {
+     "pose": "praying-please",
+     "file": "04-noir-suit/praying-please.webp",
+     "bytes": 25868,
+     "sha256": "f1c3faf3d224a03d385f21dce99985ae2a19c053512acee11107e28f488c38d0"
+    },
+    {
+     "pose": "angry-fist",
+     "file": "04-noir-suit/angry-fist.webp",
+     "bytes": 32502,
+     "sha256": "ce44fe070a8f7e9202ed5d932a034d84d8c72cccb3186c3dd3711f533cc2f50d"
+    },
+    {
+     "pose": "scared-hiding",
+     "file": "04-noir-suit/scared-hiding.webp",
+     "bytes": 26592,
+     "sha256": "ef05b03fddf34b6f6592c04bdf79731af8a142a5ef3cf94ced765c30da97da6f"
+    },
+    {
+     "pose": "confused-scratch",
+     "file": "04-noir-suit/confused-scratch.webp",
+     "bytes": 30936,
+     "sha256": "29f67c6a6dba02cc293e46a931fe95e8fd730025155acb7f88cabc516502247e"
+    },
+    {
+     "pose": "idea-lightbulb",
+     "file": "04-noir-suit/idea-lightbulb.webp",
+     "bytes": 36762,
+     "sha256": "56bf4149a4580fb0dfe870425e926bf1c4163bcd0115fdfc42b90d03c3681e98"
+    },
+    {
+     "pose": "typing-laptop",
+     "file": "04-noir-suit/typing-laptop.webp",
+     "bytes": 27622,
+     "sha256": "229cc174db20456e36256bcde1d33c092935b8fa71cbb22f8cf757881222e541"
+    },
+    {
+     "pose": "holding-money",
+     "file": "04-noir-suit/holding-money.webp",
+     "bytes": 34240,
+     "sha256": "c5caeeaf48e9a229f263aee86406d6d6939ddd47ae74d01009f064b57c80daec"
+    },
+    {
+     "pose": "holding-key",
+     "file": "04-noir-suit/holding-key.webp",
+     "bytes": 35378,
+     "sha256": "24acc6b37b0b33d14b46f17dc6ef9dc5793c280be440c34d98e2f10401c29bb4"
+    },
+    {
+     "pose": "holding-shield",
+     "file": "04-noir-suit/holding-shield.webp",
+     "bytes": 33850,
+     "sha256": "6a41c4c1fb4c383cb63926ac838aef51a45baeab7e5a70a1e5c1778460697529"
+    },
+    {
+     "pose": "holding-book",
+     "file": "04-noir-suit/holding-book.webp",
+     "bytes": 26934,
+     "sha256": "de05f31a07a83100fe4d7b119a22216aa27c125ca2a0a10ebddfa63397925844"
+    },
+    {
+     "pose": "holding-mic",
+     "file": "04-noir-suit/holding-mic.webp",
+     "bytes": 32242,
+     "sha256": "7d1524bdce811875b1cf3656f50f036b2c5be90d906eb27ed538860c008b55b9"
+    },
+    {
+     "pose": "wearing-headphones",
+     "file": "04-noir-suit/wearing-headphones.webp",
+     "bytes": 33736,
+     "sha256": "0dd2d6e89f2204f45593e9e2958f04cefb228854875b87c93c8870ff8a995d8c"
+    },
+    {
+     "pose": "drinking-coffee",
+     "file": "04-noir-suit/drinking-coffee.webp",
+     "bytes": 31050,
+     "sha256": "eb3aa968b86c9452c8b9633436b0a3d6da987ad846ed469a32134795c6f778a1"
+    },
+    {
+     "pose": "sleeping",
+     "file": "04-noir-suit/sleeping.webp",
+     "bytes": 24256,
+     "sha256": "8c249d05903f49599592f9344ea151a162d8b4e6f1941954f9e2646a0b6662fc"
+    },
+    {
+     "pose": "running",
+     "file": "04-noir-suit/running.webp",
+     "bytes": 32104,
+     "sha256": "f6c4522236e7b2dcafb8df0ef3e6c99c584b73ec1db19d7025cddc138c5870f3"
+    },
+    {
+     "pose": "jumping",
+     "file": "04-noir-suit/jumping.webp",
+     "bytes": 34912,
+     "sha256": "f99f09895db17385f52da6b76df4766988b2f8fe3081571b3c1cd93cd7de0b7e"
+    },
+    {
+     "pose": "arms-crossed",
+     "file": "04-noir-suit/arms-crossed.webp",
+     "bytes": 23976,
+     "sha256": "b07496feceadb892e4f4a2e9ad5f13ce6908ef5d3464a4845c7bb4affad9854f"
+    },
+    {
+     "pose": "hands-on-hips",
+     "file": "04-noir-suit/hands-on-hips.webp",
+     "bytes": 29526,
+     "sha256": "f3ce0b9dd1e99f5958f5a71c6a7b8add51a7eb1f07e86a8e6d2424a70177a950"
+    },
+    {
+     "pose": "bowing",
+     "file": "04-noir-suit/bowing.webp",
+     "bytes": 27128,
+     "sha256": "82b0ffef2fc08a492ed72405929f5fab4e582a0a58861ffd64ee33c395b1b23d"
+    },
+    {
+     "pose": "waving-goodbye",
+     "file": "04-noir-suit/waving-goodbye.webp",
+     "bytes": 33712,
+     "sha256": "0666fce3613cf2723e9bf293b4ba58e6b57d8586df03a3686e1120c63075529b"
+    },
+    {
+     "pose": "counting-fingers",
+     "file": "04-noir-suit/counting-fingers.webp",
+     "bytes": 30596,
+     "sha256": "5ca85781fe8a95c724c35f4f37d43ac70996fe9bc356bb582e9aab2d6236b049"
+    },
+    {
+     "pose": "whispering",
+     "file": "04-noir-suit/whispering.webp",
+     "bytes": 32790,
+     "sha256": "b3cc150c58dede34bcb38f5383c0dc3f2ad6bab4e57c9cbe720a698d9a11cfd2"
+    },
+    {
+     "pose": "shouting-megaphone",
+     "file": "04-noir-suit/shouting-megaphone.webp",
+     "bytes": 36486,
+     "sha256": "47d392d5a5301ea28e70b90f835e4496c843f01500b3b928fe97d4a0fdc96cdd"
+    },
+    {
+     "pose": "binoculars",
+     "file": "04-noir-suit/binoculars.webp",
+     "bytes": 29356,
+     "sha256": "b248cec5fbd3839be180a655ebb174f938fad7a830071a5ad853f20b87f57e40"
+    },
+    {
+     "pose": "holding-umbrella",
+     "file": "04-noir-suit/holding-umbrella.webp",
+     "bytes": 36524,
+     "sha256": "ca3740df739408ab940bab03b7220325f70e679ed9cce154c1dfad40add7cc85"
+    },
+    {
+     "pose": "carrying-box",
+     "file": "04-noir-suit/carrying-box.webp",
+     "bytes": 26102,
+     "sha256": "1d945a69f9094563d19b43da635e6df40421cffa6beb7db41b029d9c9e9f331f"
+    },
+    {
+     "pose": "pointing-at-screen",
+     "file": "04-noir-suit/pointing-at-screen.webp",
+     "bytes": 35510,
+     "sha256": "4de7f1e9a69c881aff7a848c8c377eb3df4c038e25dc3a0e12879fe61aee81ac"
+    },
+    {
+     "pose": "holding-credit-card",
+     "file": "04-noir-suit/holding-credit-card.webp",
+     "bytes": 32684,
+     "sha256": "397dea2597bdb693cf2d586d33573aed691fde0f032ef7a3e89e3d043262b411"
+    },
+    {
+     "pose": "holding-clock",
+     "file": "04-noir-suit/holding-clock.webp",
+     "bytes": 28370,
+     "sha256": "14799bff62f22ba62a459cc32012f4284308988904d61530865bcdd16f0a2861"
+    },
+    {
+     "pose": "holding-checkmark",
+     "file": "04-noir-suit/holding-checkmark.webp",
+     "bytes": 28136,
+     "sha256": "2ab0b64d48ef0e622acd856047ae5ecf7999ed06cc1ae74081594c615848d608"
+    },
+    {
+     "pose": "holding-x-sign",
+     "file": "04-noir-suit/holding-x-sign.webp",
+     "bytes": 28928,
+     "sha256": "7ac60ed571eea4d883ec674ca227fb40bee4e2477006741526e26d458bbad1c4"
+    },
+    {
+     "pose": "sitting-thinking",
+     "file": "04-noir-suit/sitting-thinking.webp",
+     "bytes": 21972,
+     "sha256": "f3683dd77c91a7c6c330648a9ea06ce23e944695df1c633b73de75f5e612c915"
+    }
+   ],
+   "pose_count": 50,
+   "png_bytes": 5740879,
+   "webp_bytes": 1510922
+  },
+  "05-storytime-doodle": {
+   "skill_folder": "05_storytime-doodle",
+   "poses": [
+    {
+     "pose": "welcome",
+     "file": "05-storytime-doodle/welcome.webp",
+     "bytes": 31442,
+     "sha256": "e869f9a7d55e8cc05b49ecc49b844466db3e9ffb6bce07247ca22fc2cec0b217"
+    },
+    {
+     "pose": "point-left",
+     "file": "05-storytime-doodle/point-left.webp",
+     "bytes": 26114,
+     "sha256": "dc39a25102c134b6014ca4209f0d076a9dd2116f2c75fc80bef23a43b5583bdb"
+    },
+    {
+     "pose": "present-right",
+     "file": "05-storytime-doodle/present-right.webp",
+     "bytes": 28960,
+     "sha256": "448fef116b96cd6d0abeafb07c27548415bd54f8bce935273704db0c34b6152a"
+    },
+    {
+     "pose": "think",
+     "file": "05-storytime-doodle/think.webp",
+     "bytes": 21904,
+     "sha256": "426d71de99b2f0c07fce716841ed4bf31eb269ebe09c87d40a418ea986c0b465"
+    },
+    {
+     "pose": "compare",
+     "file": "05-storytime-doodle/compare.webp",
+     "bytes": 34364,
+     "sha256": "1092df0e6c15ef6dfc8beef53fb549cf9c29c205813caf006f8dd4b7e2d3b3f7"
+    },
+    {
+     "pose": "surprised",
+     "file": "05-storytime-doodle/surprised.webp",
+     "bytes": 24280,
+     "sha256": "37ab076d8de6bb7df2804411c283c3c498e1c6cf1edada31bc250c32a2c51eac"
+    },
+    {
+     "pose": "shocked",
+     "file": "05-storytime-doodle/shocked.webp",
+     "bytes": 20302,
+     "sha256": "127cf31479ed5c0c2c9b931b4df82c015af084cb600984d8e862f3566b2a8dfa"
+    },
+    {
+     "pose": "warning-stop",
+     "file": "05-storytime-doodle/warning-stop.webp",
+     "bytes": 21326,
+     "sha256": "ff00703a7c4b530490daa8d9c7aafa788cd46ef2c81dcb692e8ff8adb2c1e908"
+    },
+    {
+     "pose": "holding-phone",
+     "file": "05-storytime-doodle/holding-phone.webp",
+     "bytes": 20998,
+     "sha256": "f5a6194d2b8a729b235f0f4debca1fc98fe908e0fadeb473fe47a9bece0c5fb0"
+    },
+    {
+     "pose": "celebrating",
+     "file": "05-storytime-doodle/celebrating.webp",
+     "bytes": 23708,
+     "sha256": "d4a73ddac9bee0a69737bea19cfdbd321cda52c3165578dd921aff15a2f4be12"
+    },
+    {
+     "pose": "sad-defeated",
+     "file": "05-storytime-doodle/sad-defeated.webp",
+     "bytes": 19102,
+     "sha256": "eaa18518430cf45dd320d9c5056e9d76356c502cb31f57fdd484de326f084a19"
+    },
+    {
+     "pose": "magnifying-glass",
+     "file": "05-storytime-doodle/magnifying-glass.webp",
+     "bytes": 20764,
+     "sha256": "872af4e73dca4240a11aec08334842cb236646abe56f5da086466a70813e2e01"
+    },
+    {
+     "pose": "pointing-up",
+     "file": "05-storytime-doodle/pointing-up.webp",
+     "bytes": 23798,
+     "sha256": "de7ceb58043b5c62e264ed5958ee7febd53c232915a7e2ce3c0ec6c1b9ed5809"
+    },
+    {
+     "pose": "pointing-down",
+     "file": "05-storytime-doodle/pointing-down.webp",
+     "bytes": 19596,
+     "sha256": "9474c49427c746448c528af803a2476fbf097c4646b061c401351b6b7d542ad5"
+    },
+    {
+     "pose": "shrugging",
+     "file": "05-storytime-doodle/shrugging.webp",
+     "bytes": 25492,
+     "sha256": "a7c4483984dd86ba8ed30335418207e8353e9ee59aab8dc6a9742a77ddcc6dfb"
+    },
+    {
+     "pose": "facepalm",
+     "file": "05-storytime-doodle/facepalm.webp",
+     "bytes": 18458,
+     "sha256": "d875a75f14666e18aa5a1e0c7de6fd9b1f2a5714eaac26985d257d94ad9a6e3c"
+    },
+    {
+     "pose": "thumbs-down",
+     "file": "05-storytime-doodle/thumbs-down.webp",
+     "bytes": 21544,
+     "sha256": "6e3c322c80505f61e2e7be362ca4298516199133bc7717f03126e9ea27c884a5"
+    },
+    {
+     "pose": "clapping",
+     "file": "05-storytime-doodle/clapping.webp",
+     "bytes": 21622,
+     "sha256": "2c9d5504683dac37fcdd572b3227978eb77745ab4d57dc810d0aa7156e4ce66f"
+    },
+    {
+     "pose": "praying-please",
+     "file": "05-storytime-doodle/praying-please.webp",
+     "bytes": 19114,
+     "sha256": "1bbc6d44a8cb8bec922af7a12caf71374d55d61c829d17f68c70448f955a25fb"
+    },
+    {
+     "pose": "angry-fist",
+     "file": "05-storytime-doodle/angry-fist.webp",
+     "bytes": 22736,
+     "sha256": "a8d5b0e2d9edd0eab5ea7dd2df18fa6722df5b1085e2e4d643e20105f2fcc145"
+    },
+    {
+     "pose": "scared-hiding",
+     "file": "05-storytime-doodle/scared-hiding.webp",
+     "bytes": 21332,
+     "sha256": "409cbd55811f9f64d31be1bdc7a1362fe54ec01779e1a3ca8919b2bdeacc52db"
+    },
+    {
+     "pose": "confused-scratch",
+     "file": "05-storytime-doodle/confused-scratch.webp",
+     "bytes": 19434,
+     "sha256": "4d41650e2f243c64bc818dafe16058f5103500fe52208b2186d843b3f14ec189"
+    },
+    {
+     "pose": "idea-lightbulb",
+     "file": "05-storytime-doodle/idea-lightbulb.webp",
+     "bytes": 28998,
+     "sha256": "459515a708763f693e20482a38836fc89102d7096aa62c429d35933bd6e8a8d4"
+    },
+    {
+     "pose": "typing-laptop",
+     "file": "05-storytime-doodle/typing-laptop.webp",
+     "bytes": 19564,
+     "sha256": "0277c4a86726f65ab342d0b3cbd51509590d66a56f5051fb6321822c8f83d3c7"
+    },
+    {
+     "pose": "holding-money",
+     "file": "05-storytime-doodle/holding-money.webp",
+     "bytes": 28612,
+     "sha256": "1f287b966be017cac801d193e6b8102fb8cbe0937e5ea78d8c3f09a1c54798ac"
+    },
+    {
+     "pose": "holding-key",
+     "file": "05-storytime-doodle/holding-key.webp",
+     "bytes": 27960,
+     "sha256": "241199cb0ca748b7d99ca59d6b078ced2ed25ffb9be2abe48713c5b433b4f748"
+    },
+    {
+     "pose": "holding-shield",
+     "file": "05-storytime-doodle/holding-shield.webp",
+     "bytes": 21586,
+     "sha256": "60dba0501ad53ec025994b9da23ccc8c3d1aebbf1db1f0a1f0e0295fb042e8f7"
+    },
+    {
+     "pose": "holding-book",
+     "file": "05-storytime-doodle/holding-book.webp",
+     "bytes": 25396,
+     "sha256": "abf95c142911abb3ebd69172aa9f91b5a4425f7e35e1d6cb5202d06235b62dbd"
+    },
+    {
+     "pose": "holding-mic",
+     "file": "05-storytime-doodle/holding-mic.webp",
+     "bytes": 21624,
+     "sha256": "8d1ace68f5772ed2acbd6061fdf2a80e7c204a1ccd5bb9c392ec5b10ea075e78"
+    },
+    {
+     "pose": "wearing-headphones",
+     "file": "05-storytime-doodle/wearing-headphones.webp",
+     "bytes": 27414,
+     "sha256": "73252606d1fa52d2debb8918cc588ea2105b117ae8aeb241179dc42c44902a3e"
+    },
+    {
+     "pose": "drinking-coffee",
+     "file": "05-storytime-doodle/drinking-coffee.webp",
+     "bytes": 22160,
+     "sha256": "52a6fd6faec94520291f2f851e3fa30e48ce0cc3e1853b5fd4a5438fea4dcb18"
+    },
+    {
+     "pose": "sleeping",
+     "file": "05-storytime-doodle/sleeping.webp",
+     "bytes": 23588,
+     "sha256": "11df9e409061045a62a0dd45f1b200b21be79c91f3c2fc2246ddf9e6b6598ebd"
+    },
+    {
+     "pose": "running",
+     "file": "05-storytime-doodle/running.webp",
+     "bytes": 27520,
+     "sha256": "d82e2fabf29dd23525fab247fd2bed92450869b20f0823fa93d7b7e29aef7da7"
+    },
+    {
+     "pose": "jumping",
+     "file": "05-storytime-doodle/jumping.webp",
+     "bytes": 28714,
+     "sha256": "a6061b7cae506a9f194305bbfee770e9a49b8742212ded9d5772aa83ff297e1f"
+    },
+    {
+     "pose": "arms-crossed",
+     "file": "05-storytime-doodle/arms-crossed.webp",
+     "bytes": 19428,
+     "sha256": "deaaba77e943907d3b547c4873a9c9fcae7e2fc35a24f907ce09de321dbb165b"
+    },
+    {
+     "pose": "hands-on-hips",
+     "file": "05-storytime-doodle/hands-on-hips.webp",
+     "bytes": 23544,
+     "sha256": "2f2a8b25ef70899db7c119f512221810198b916635587a0f915d0ebafdc665da"
+    },
+    {
+     "pose": "bowing",
+     "file": "05-storytime-doodle/bowing.webp",
+     "bytes": 19830,
+     "sha256": "549808e231aff942cd36791a26cd8989e91168130b038c8d49ada1259703dcb1"
+    },
+    {
+     "pose": "waving-goodbye",
+     "file": "05-storytime-doodle/waving-goodbye.webp",
+     "bytes": 22356,
+     "sha256": "badc5615deee779e1f287978e59f83a00245bf8278a524ac2b344899cc8b2f46"
+    },
+    {
+     "pose": "counting-fingers",
+     "file": "05-storytime-doodle/counting-fingers.webp",
+     "bytes": 23490,
+     "sha256": "6be329525c2b097b3082ffc94ca10d4c8c60d9c55e7e5d484b9ef18fd0ece883"
+    },
+    {
+     "pose": "whispering",
+     "file": "05-storytime-doodle/whispering.webp",
+     "bytes": 20136,
+     "sha256": "474855a4558d57c5794d64d98805ebf5d633beba52bb38e34cec89b521fd0102"
+    },
+    {
+     "pose": "shouting-megaphone",
+     "file": "05-storytime-doodle/shouting-megaphone.webp",
+     "bytes": 32962,
+     "sha256": "120f9a74a71e3f703549a046993be628f23a5548852b36c530829a5ff1e5da4a"
+    },
+    {
+     "pose": "binoculars",
+     "file": "05-storytime-doodle/binoculars.webp",
+     "bytes": 20986,
+     "sha256": "6219be3e28bbd884bf23cbb5efe9850206489b8fbf28ce8679d603dd00d5b2fd"
+    },
+    {
+     "pose": "holding-umbrella",
+     "file": "05-storytime-doodle/holding-umbrella.webp",
+     "bytes": 33966,
+     "sha256": "8f3e36b990111283db78043db0b4a39db34dfc515c392e4ba06b6d53dc8598be"
+    },
+    {
+     "pose": "carrying-box",
+     "file": "05-storytime-doodle/carrying-box.webp",
+     "bytes": 19624,
+     "sha256": "fe2d92750f546e67387636abc78bfdebca9e56c1c5baf5b06926dc66cda803a5"
+    },
+    {
+     "pose": "pointing-at-screen",
+     "file": "05-storytime-doodle/pointing-at-screen.webp",
+     "bytes": 24598,
+     "sha256": "fbe45d2c99341e6d3709f15aa47b841916a915fab719325b52cb473fb4cac092"
+    },
+    {
+     "pose": "holding-credit-card",
+     "file": "05-storytime-doodle/holding-credit-card.webp",
+     "bytes": 23558,
+     "sha256": "f18e5647402fba70f557aa0afa7d5a1268b58d66c03e94faa76e1d1381adc89f"
+    },
+    {
+     "pose": "holding-clock",
+     "file": "05-storytime-doodle/holding-clock.webp",
+     "bytes": 21866,
+     "sha256": "21bf27d7a846afe69f9b37b23f65a4cf7c511d916d5f9d7eb51b6174175b41c2"
+    },
+    {
+     "pose": "holding-checkmark",
+     "file": "05-storytime-doodle/holding-checkmark.webp",
+     "bytes": 19394,
+     "sha256": "f32d03a4f021179670ae92fd079ef073357f2d2db243c234109b2242309cc9d0"
+    },
+    {
+     "pose": "holding-x-sign",
+     "file": "05-storytime-doodle/holding-x-sign.webp",
+     "bytes": 21102,
+     "sha256": "83babb3f6312088fe8816b0e5098b9203116e0afafedc838ba894c3577040193"
+    },
+    {
+     "pose": "sitting-thinking",
+     "file": "05-storytime-doodle/sitting-thinking.webp",
+     "bytes": 18518,
+     "sha256": "f5c5fc6845250cec8d4bfa94f8dd1b5a3ea6ed923ae211374bdc01f6843554f0"
+    }
+   ],
+   "pose_count": 50,
+   "png_bytes": 5128699,
+   "webp_bytes": 1174884
+  },
+  "06-gym-stickman": {
+   "skill_folder": "06_gym-whiteboard-stickman",
+   "poses": [
+    {
+     "pose": "welcome",
+     "file": "06-gym-stickman/welcome.webp",
+     "bytes": 35584,
+     "sha256": "b3a599badec48659bc1b3d1c20f44f0cffcf664bb687a2da4b1dc51216f9fa78"
+    },
+    {
+     "pose": "point-left",
+     "file": "06-gym-stickman/point-left.webp",
+     "bytes": 33718,
+     "sha256": "ed9380b883a9a44d1dca2cfe5456dcbab2d6f83ee66432edd59667e14880acc0"
+    },
+    {
+     "pose": "present-right",
+     "file": "06-gym-stickman/present-right.webp",
+     "bytes": 34024,
+     "sha256": "bb89e3595e96c6b35dca34af56f47e021b51bf74b089e352154b197be891e110"
+    },
+    {
+     "pose": "think",
+     "file": "06-gym-stickman/think.webp",
+     "bytes": 29310,
+     "sha256": "484558a98c2e5a62b2350b942efbfc7745c9b3039cfb583fa5a9773a4bb32527"
+    },
+    {
+     "pose": "compare",
+     "file": "06-gym-stickman/compare.webp",
+     "bytes": 33510,
+     "sha256": "780f48b1014743003e765d5644c0cda8eadd5f8d4e1df469eddce638b8ca5108"
+    },
+    {
+     "pose": "dumbbell-curl",
+     "file": "06-gym-stickman/dumbbell-curl.webp",
+     "bytes": 35720,
+     "sha256": "df5bac2e5533111c819d28f03529ab5bb57cc3795db50ec08c1728113e793d86"
+    },
+    {
+     "pose": "shocked",
+     "file": "06-gym-stickman/shocked.webp",
+     "bytes": 26078,
+     "sha256": "f5caccd62e20af416073df1cb0741f50a8645e23a6de351ac15369679a25e243"
+    },
+    {
+     "pose": "warning-stop",
+     "file": "06-gym-stickman/warning-stop.webp",
+     "bytes": 31460,
+     "sha256": "be30e7103d4f14a23e946f5d7538f494fff7947621ac0e3d4bc375e3b5ddd18a"
+    },
+    {
+     "pose": "holding-phone",
+     "file": "06-gym-stickman/holding-phone.webp",
+     "bytes": 30262,
+     "sha256": "26c3f05beecd69539f18bfed0efa68d520797ece89ee9e0ed5ff33a237c3693a"
+    },
+    {
+     "pose": "celebrating",
+     "file": "06-gym-stickman/celebrating.webp",
+     "bytes": 29162,
+     "sha256": "931f60c6f46587fb80e95ae8f2ea380dbb5da1c0bb35179c132dd1d7a3f77056"
+    },
+    {
+     "pose": "sad-defeated",
+     "file": "06-gym-stickman/sad-defeated.webp",
+     "bytes": 27728,
+     "sha256": "205992ebdedc246009822c811775f12bf346019cde11694efb01b1926eda08d3"
+    },
+    {
+     "pose": "magnifying-glass",
+     "file": "06-gym-stickman/magnifying-glass.webp",
+     "bytes": 32568,
+     "sha256": "e8ae41e83ee3a1635e18b5ee047e97adaaf9bbdf329bad0593b78d1a01f8227c"
+    },
+    {
+     "pose": "pointing-up",
+     "file": "06-gym-stickman/pointing-up.webp",
+     "bytes": 33196,
+     "sha256": "fd2dd3c0dcc684f4820113e3211c6ece7b7d1d88ea2ad0b1660a7626dafa8514"
+    },
+    {
+     "pose": "pointing-down",
+     "file": "06-gym-stickman/pointing-down.webp",
+     "bytes": 33508,
+     "sha256": "c9274cb0ad2ef7f20e6385401da2c4687a5026251e142f60ac69e4c5ce036f20"
+    },
+    {
+     "pose": "shrugging",
+     "file": "06-gym-stickman/shrugging.webp",
+     "bytes": 33584,
+     "sha256": "aa92eba32ca3b8aab4d8db06f4889712a7bc76bbbe20cdd38c5598d75af0fc92"
+    },
+    {
+     "pose": "facepalm",
+     "file": "06-gym-stickman/facepalm.webp",
+     "bytes": 28870,
+     "sha256": "d3815f849cd5fc200191097c9415ff9078ef4e2717d5936c9acd074e2febf4ff"
+    },
+    {
+     "pose": "thumbs-down",
+     "file": "06-gym-stickman/thumbs-down.webp",
+     "bytes": 32326,
+     "sha256": "93776ab0a98a53df8364722061333ae72a7e5cbcef150a259631b1fc35c0632f"
+    },
+    {
+     "pose": "clapping",
+     "file": "06-gym-stickman/clapping.webp",
+     "bytes": 29972,
+     "sha256": "f81732da6f0637ad06b7250969ce78301be2133301a3a09f5ef9757d83bc3b56"
+    },
+    {
+     "pose": "praying-please",
+     "file": "06-gym-stickman/praying-please.webp",
+     "bytes": 28382,
+     "sha256": "a452608816b9c2200bd94de6caf28a5c3d979d939af1e1d362be9b5cd7ffe246"
+    },
+    {
+     "pose": "angry-fist",
+     "file": "06-gym-stickman/angry-fist.webp",
+     "bytes": 34170,
+     "sha256": "16831a9acaf032e4d74798c4b6153436c77faaf7fa0e89b5a998594a22563b82"
+    },
+    {
+     "pose": "scared-hiding",
+     "file": "06-gym-stickman/scared-hiding.webp",
+     "bytes": 32856,
+     "sha256": "207a3adc2ef081bd5ad26f4c3f9c33787deb90df86b37b2afd6bd8e77776ab20"
+    },
+    {
+     "pose": "confused-scratch",
+     "file": "06-gym-stickman/confused-scratch.webp",
+     "bytes": 32216,
+     "sha256": "9c69a9a9f1662e1e50e4417065e288441ff91575e222a235e37b8500b56d41fe"
+    },
+    {
+     "pose": "idea-lightbulb",
+     "file": "06-gym-stickman/idea-lightbulb.webp",
+     "bytes": 38342,
+     "sha256": "edf27a4cf09144e691c2a01d2966550e75cb1b23cb6872cd985a4e0d4dc57263"
+    },
+    {
+     "pose": "typing-laptop",
+     "file": "06-gym-stickman/typing-laptop.webp",
+     "bytes": 34046,
+     "sha256": "2f82a1702435b5d4ff5f793358d3f183051bd05246ea856007e066cda0015562"
+    },
+    {
+     "pose": "holding-money",
+     "file": "06-gym-stickman/holding-money.webp",
+     "bytes": 38610,
+     "sha256": "39204dac63b2dcc94c806ecbd22f1e84cd7d2952b9a44ef781f2d6c1a4ccccb2"
+    },
+    {
+     "pose": "holding-key",
+     "file": "06-gym-stickman/holding-key.webp",
+     "bytes": 39576,
+     "sha256": "9a12387188819a4aee9c0402a89d20d2b8ade504d0bda88e98ff997df81a015b"
+    },
+    {
+     "pose": "holding-shield",
+     "file": "06-gym-stickman/holding-shield.webp",
+     "bytes": 31956,
+     "sha256": "a355b4bc19c8ddb8dc1857d48ead075c0d8da2cee2ef482ec03b3deed0ddf2b7"
+    },
+    {
+     "pose": "holding-book",
+     "file": "06-gym-stickman/holding-book.webp",
+     "bytes": 32518,
+     "sha256": "638af34e8dff13bfb3afa7f5e1c9d2acce503e8fe497347446ba56a125fcde10"
+    },
+    {
+     "pose": "holding-mic",
+     "file": "06-gym-stickman/holding-mic.webp",
+     "bytes": 34550,
+     "sha256": "d826e745d8ee4d7ee22189eceb5ef3a5862d45fbc94de975e48e2dd20073a590"
+    },
+    {
+     "pose": "wearing-headphones",
+     "file": "06-gym-stickman/wearing-headphones.webp",
+     "bytes": 35852,
+     "sha256": "8ab77515bbff033360101cefdccf786e410d47c993f60ed338c1864a92893bb0"
+    },
+    {
+     "pose": "drinking-coffee",
+     "file": "06-gym-stickman/drinking-coffee.webp",
+     "bytes": 33494,
+     "sha256": "2a7eefca40eaa2c814704e16bc1f4376e764e256ab30694896627e2bd2e18b71"
+    },
+    {
+     "pose": "sleeping",
+     "file": "06-gym-stickman/sleeping.webp",
+     "bytes": 24446,
+     "sha256": "2507bf279463b4f6be6e8451de8e1958f6680a4370dba0df445756fb86bfbf7a"
+    },
+    {
+     "pose": "running",
+     "file": "06-gym-stickman/running.webp",
+     "bytes": 34814,
+     "sha256": "2bf602f82ad34a3d0d152617c890718ffc01c27fb4d7ef292bb52ff1660b519e"
+    },
+    {
+     "pose": "jumping",
+     "file": "06-gym-stickman/jumping.webp",
+     "bytes": 38038,
+     "sha256": "1a2455dbc672c7d7bb854bf95ab9ccb72b75f569339a8eafbde7ae58de1ffa02"
+    },
+    {
+     "pose": "arms-crossed",
+     "file": "06-gym-stickman/arms-crossed.webp",
+     "bytes": 26416,
+     "sha256": "5947d40d13f73f6e107fd9587a22041b07115086d1c08fbe516e8d9674ee6454"
+    },
+    {
+     "pose": "hands-on-hips",
+     "file": "06-gym-stickman/hands-on-hips.webp",
+     "bytes": 31856,
+     "sha256": "7ec28ba0a336a5cfb77e9443d5d73968879576320f73fa7c68ae1dc0df7cf549"
+    },
+    {
+     "pose": "bowing",
+     "file": "06-gym-stickman/bowing.webp",
+     "bytes": 28840,
+     "sha256": "8e1b450181a1b74905d15d2744492b4eac41ab0e2f6b1398137468936bdfce5b"
+    },
+    {
+     "pose": "waving-goodbye",
+     "file": "06-gym-stickman/waving-goodbye.webp",
+     "bytes": 33746,
+     "sha256": "4e386a70868836961fe2d78226c9d5e75eae49a4d79c5ad4ea829ccfdc092aca"
+    },
+    {
+     "pose": "counting-fingers",
+     "file": "06-gym-stickman/counting-fingers.webp",
+     "bytes": 30228,
+     "sha256": "60001a0b75e8032bce5da4d4711fcce6b21e36cee1a4539c4dc962c1f297286e"
+    },
+    {
+     "pose": "whispering",
+     "file": "06-gym-stickman/whispering.webp",
+     "bytes": 30390,
+     "sha256": "99549b9bb1182af2965eda6c293474e0a36a93703f0a9e3d860bc707b81b3a39"
+    },
+    {
+     "pose": "shouting-megaphone",
+     "file": "06-gym-stickman/shouting-megaphone.webp",
+     "bytes": 38028,
+     "sha256": "3222d597d22a8a89684fd8ca0e8999470953cd30a9a209beba0d33f398c91691"
+    },
+    {
+     "pose": "binoculars",
+     "file": "06-gym-stickman/binoculars.webp",
+     "bytes": 28810,
+     "sha256": "0f45cb4d4f36f3b3b920af1999725edd524f5bb5af9f2e5dd427b2e599d0f892"
+    },
+    {
+     "pose": "holding-umbrella",
+     "file": "06-gym-stickman/holding-umbrella.webp",
+     "bytes": 39986,
+     "sha256": "c90e4fd508c0c03e1503cb59bc53cd871676421f3c32df82165c24185d8d114f"
+    },
+    {
+     "pose": "carrying-box",
+     "file": "06-gym-stickman/carrying-box.webp",
+     "bytes": 30774,
+     "sha256": "fbc448342977d509b104e4d2479dadf8bd86867741406c8512ce3a86c74c156d"
+    },
+    {
+     "pose": "pointing-at-screen",
+     "file": "06-gym-stickman/pointing-at-screen.webp",
+     "bytes": 40042,
+     "sha256": "636f1a0af38feb582d7138dd5c729bcf48dbd91a96bb5624b4d56bdc38be420a"
+    },
+    {
+     "pose": "holding-credit-card",
+     "file": "06-gym-stickman/holding-credit-card.webp",
+     "bytes": 34196,
+     "sha256": "d27eb3bf2fe3b5224504e56b39e150b2c9f83de279da5f6974e6b22d95c2cd9e"
+    },
+    {
+     "pose": "holding-clock",
+     "file": "06-gym-stickman/holding-clock.webp",
+     "bytes": 31342,
+     "sha256": "a80e5f7d162b409d81b59c401e7733f19d43873e7719898d05d9242fd849d129"
+    },
+    {
+     "pose": "holding-checkmark",
+     "file": "06-gym-stickman/holding-checkmark.webp",
+     "bytes": 32258,
+     "sha256": "8bb9ad3cbf469e6921c76be9eb1f8e49354f9ee21fa7d9101e8038db62fae4ae"
+    },
+    {
+     "pose": "holding-x-sign",
+     "file": "06-gym-stickman/holding-x-sign.webp",
+     "bytes": 33012,
+     "sha256": "3596793ccebbf88c89e46bd5a9f1d9ebc3a9457145cb44c30171abef3f59017d"
+    },
+    {
+     "pose": "sitting-thinking",
+     "file": "06-gym-stickman/sitting-thinking.webp",
+     "bytes": 32882,
+     "sha256": "01e48fa00266dcbe52c88173239a8abd39a9385df640237e7a54cd660f657695"
+    }
+   ],
+   "pose_count": 50,
+   "png_bytes": 6291703,
+   "webp_bytes": 1637252
+  },
+  "07-dark-shadow": {
+   "skill_folder": "07_dark-shadow-pointer",
+   "poses": [
+    {
+     "pose": "welcome",
+     "file": "07-dark-shadow/welcome.webp",
+     "bytes": 26036,
+     "sha256": "64a09191156372f32a7bcfe6b9fd9c2600ee42a8cc13c6f8fc0f4f2402ceb098"
+    },
+    {
+     "pose": "point-left",
+     "file": "07-dark-shadow/point-left.webp",
+     "bytes": 22704,
+     "sha256": "edd55954c704a4e249534e500a8eeb69610dc5f1d64103acbb0d4c11cceaae2c"
+    },
+    {
+     "pose": "present-right",
+     "file": "07-dark-shadow/present-right.webp",
+     "bytes": 23316,
+     "sha256": "088f19d30969587775ef9f444a148a34244a6d8db28fd90d7e30b9d72b0b1fa3"
+    },
+    {
+     "pose": "think",
+     "file": "07-dark-shadow/think.webp",
+     "bytes": 19706,
+     "sha256": "12bcb7f5af9199f65536728cd26849129e2c5018ce6cba0c75954e1b168061a2"
+    },
+    {
+     "pose": "compare",
+     "file": "07-dark-shadow/compare.webp",
+     "bytes": 27532,
+     "sha256": "a05ebc227471eb3e3ec477da129ce4c90c44ff76b8f0316d116f780415e666ce"
+    },
+    {
+     "pose": "point-to-viewer",
+     "file": "07-dark-shadow/point-to-viewer.webp",
+     "bytes": 20228,
+     "sha256": "0f4284970d7d27083de113438fadc78d3d7455c6371e683bbbc1cfae355e4862"
+    },
+    {
+     "pose": "shocked",
+     "file": "07-dark-shadow/shocked.webp",
+     "bytes": 20228,
+     "sha256": "f3d40e98b6da0564d9eae61d077b3997db820314bb901d930d5b3d1af95adba5"
+    },
+    {
+     "pose": "warning-stop",
+     "file": "07-dark-shadow/warning-stop.webp",
+     "bytes": 24508,
+     "sha256": "2f7befa42642755d3ae202ca9c2c36b29c1798f726a34350b670870ad325f720"
+    },
+    {
+     "pose": "holding-phone",
+     "file": "07-dark-shadow/holding-phone.webp",
+     "bytes": 21530,
+     "sha256": "68647013f0d917ea88f932bb6a0b583c3102638bb0a0d8dd9b5e32d457bf26eb"
+    },
+    {
+     "pose": "celebrating",
+     "file": "07-dark-shadow/celebrating.webp",
+     "bytes": 31826,
+     "sha256": "541df696b68a3de4a638e868e65458d30e7284997a3e7d363be2466726d1513d"
+    },
+    {
+     "pose": "sad-defeated",
+     "file": "07-dark-shadow/sad-defeated.webp",
+     "bytes": 20866,
+     "sha256": "287e2cd49c57ea97f186f5ee2975baa33b9f36789019d88db4f46bf14634749e"
+    },
+    {
+     "pose": "magnifying-glass",
+     "file": "07-dark-shadow/magnifying-glass.webp",
+     "bytes": 26698,
+     "sha256": "1a1486a670fbab2dd1e1879c74c78b3b280242ada0ec4dd19b31fc3f702ae39b"
+    },
+    {
+     "pose": "pointing-up",
+     "file": "07-dark-shadow/pointing-up.webp",
+     "bytes": 18456,
+     "sha256": "7b07067d4de9bb1385f4c303b1ace3605a40ee110f94ce9e76e6b0c0c7d21858"
+    },
+    {
+     "pose": "pointing-down",
+     "file": "07-dark-shadow/pointing-down.webp",
+     "bytes": 20784,
+     "sha256": "e54510d39c4c86d222bd4decebe4195d96590b00f82b9faa3460c8c0b0e129e9"
+    },
+    {
+     "pose": "shrugging",
+     "file": "07-dark-shadow/shrugging.webp",
+     "bytes": 20864,
+     "sha256": "c74c899c193dbcd183f9c16bf2bf1324e9cc9040863fed2a993f17d42b81a33d"
+    },
+    {
+     "pose": "facepalm",
+     "file": "07-dark-shadow/facepalm.webp",
+     "bytes": 17254,
+     "sha256": "070c3551f0eaf8a181a2a3f9548b090028a2ff9e70110138532cff83fbef393a"
+    },
+    {
+     "pose": "thumbs-down",
+     "file": "07-dark-shadow/thumbs-down.webp",
+     "bytes": 18230,
+     "sha256": "461ac67dad33e03238a47c87e0ad09b3836b4a8d81254c411ff997cf0575943e"
+    },
+    {
+     "pose": "clapping",
+     "file": "07-dark-shadow/clapping.webp",
+     "bytes": 20532,
+     "sha256": "854b32927bb2ccb3de4d6ecbf359b7bc042b4a036a1203ac7cc32f1b7e134a01"
+    },
+    {
+     "pose": "praying-please",
+     "file": "07-dark-shadow/praying-please.webp",
+     "bytes": 19930,
+     "sha256": "1a035d5322fbf4768b62ca8c554dc4eaf5cdd7c34a84b6a317216111632f9aa6"
+    },
+    {
+     "pose": "angry-fist",
+     "file": "07-dark-shadow/angry-fist.webp",
+     "bytes": 26216,
+     "sha256": "94c1ccd985b79873c659ad65110872a404f1c503a553bb89fc6ab1da3e1c5432"
+    },
+    {
+     "pose": "scared-hiding",
+     "file": "07-dark-shadow/scared-hiding.webp",
+     "bytes": 20030,
+     "sha256": "08043f4bb8b6536606af075a98a8ad1d101a9d32b25a5471d42aff2062e6e9ca"
+    },
+    {
+     "pose": "confused-scratch",
+     "file": "07-dark-shadow/confused-scratch.webp",
+     "bytes": 21088,
+     "sha256": "ae591f4dc9fb995c5541e8ac1b2d4c9194d93e87eca138d43de9c7fa596ffa75"
+    },
+    {
+     "pose": "idea-lightbulb",
+     "file": "07-dark-shadow/idea-lightbulb.webp",
+     "bytes": 29632,
+     "sha256": "ef8ebfc564b11a8c3ccc30e0d929c6bccc01fec3ecc2a69ad5e399a0a0b06a4b"
+    },
+    {
+     "pose": "typing-laptop",
+     "file": "07-dark-shadow/typing-laptop.webp",
+     "bytes": 19494,
+     "sha256": "74b281163e8f7e1d1f8ccce6b0f0f619a01c5a3aa8f5dec9b866e1402d634c71"
+    },
+    {
+     "pose": "holding-money",
+     "file": "07-dark-shadow/holding-money.webp",
+     "bytes": 29712,
+     "sha256": "d16d51aca0ab67e8c01b8b209157b88ee611f6ae71c28253af540b02088068d1"
+    },
+    {
+     "pose": "holding-key",
+     "file": "07-dark-shadow/holding-key.webp",
+     "bytes": 26368,
+     "sha256": "2e2daebc0a29a49c4702bfcb0a18d5f0718d25b422b486a125237b3b0a1bb126"
+    },
+    {
+     "pose": "holding-shield",
+     "file": "07-dark-shadow/holding-shield.webp",
+     "bytes": 23370,
+     "sha256": "d6ab073f309044ec9594c1d5daf2bb94c7e0c5a0f92769a39e76ba9db2706ce9"
+    },
+    {
+     "pose": "holding-book",
+     "file": "07-dark-shadow/holding-book.webp",
+     "bytes": 21658,
+     "sha256": "5db9144b1ea962caee6b666da45301d9b904684cbafe2f2ff3b472b9c268d90d"
+    },
+    {
+     "pose": "holding-mic",
+     "file": "07-dark-shadow/holding-mic.webp",
+     "bytes": 27726,
+     "sha256": "4bc8ec96220aedf91e903a64c2f7048969424771d63d3f941304099d5c6627b4"
+    },
+    {
+     "pose": "wearing-headphones",
+     "file": "07-dark-shadow/wearing-headphones.webp",
+     "bytes": 22676,
+     "sha256": "ce9c5d07f63d00656139c616a4512137dc818ddd2909e5bd94324eb3188a09f0"
+    },
+    {
+     "pose": "drinking-coffee",
+     "file": "07-dark-shadow/drinking-coffee.webp",
+     "bytes": 21396,
+     "sha256": "9babf20961f1732a7037eb464030293c9fb9551f9f698df74a1a63dd28035c85"
+    },
+    {
+     "pose": "sleeping",
+     "file": "07-dark-shadow/sleeping.webp",
+     "bytes": 16672,
+     "sha256": "c1a76f3f6d480735fd40110ce4773b026888ac9337c032f18d2467d3ec662868"
+    },
+    {
+     "pose": "running",
+     "file": "07-dark-shadow/running.webp",
+     "bytes": 20286,
+     "sha256": "fabe1bb7371c0f85f49c3099506b92a392b03473a976d44ad821f116d4f09746"
+    },
+    {
+     "pose": "jumping",
+     "file": "07-dark-shadow/jumping.webp",
+     "bytes": 22222,
+     "sha256": "7ce6fbb0b9f784cb057d769a643e628d387eea5e2aaff20e772871a71c131e25"
+    },
+    {
+     "pose": "arms-crossed",
+     "file": "07-dark-shadow/arms-crossed.webp",
+     "bytes": 18242,
+     "sha256": "b2086efbbadf62a3cefce09f78be879f3ae8a35a2883bd95de44defee1b18a4c"
+    },
+    {
+     "pose": "hands-on-hips",
+     "file": "07-dark-shadow/hands-on-hips.webp",
+     "bytes": 23348,
+     "sha256": "d1461465a1235fa4c18e2dd12a9e88bada73d82a735aa10f998bcea6262418b7"
+    },
+    {
+     "pose": "bowing",
+     "file": "07-dark-shadow/bowing.webp",
+     "bytes": 18866,
+     "sha256": "8d686cb5de2895e9a94b2882a5e8f58d8b33ad8ea78f26ebd0e77a0963f0b6af"
+    },
+    {
+     "pose": "waving-goodbye",
+     "file": "07-dark-shadow/waving-goodbye.webp",
+     "bytes": 27812,
+     "sha256": "7db2bdb0cf0caacbee62c88364bbda6f8d083147c8c3152957cead9e65dcbafb"
+    },
+    {
+     "pose": "counting-fingers",
+     "file": "07-dark-shadow/counting-fingers.webp",
+     "bytes": 24202,
+     "sha256": "1b744334d2485a20f10766a7debe3f8a8f774f144b34a10fada313a4a185b339"
+    },
+    {
+     "pose": "whispering",
+     "file": "07-dark-shadow/whispering.webp",
+     "bytes": 22402,
+     "sha256": "0b0ec999d560db1cd36d90ba0d335e6b382269b96cd1a4ea84fcaf818d7fb57a"
+    },
+    {
+     "pose": "shouting-megaphone",
+     "file": "07-dark-shadow/shouting-megaphone.webp",
+     "bytes": 31264,
+     "sha256": "cdbb40369d12e2e508bb8fbfc991db669ec18197a282c63d9cacba36015dd63e"
+    },
+    {
+     "pose": "binoculars",
+     "file": "07-dark-shadow/binoculars.webp",
+     "bytes": 22682,
+     "sha256": "14e46336f6a835c10feb904292d718bb6840d7da46ef39f01844cb47227fa751"
+    },
+    {
+     "pose": "holding-umbrella",
+     "file": "07-dark-shadow/holding-umbrella.webp",
+     "bytes": 32178,
+     "sha256": "696efd4e2038fec918990ae1c0367af70017b2cc09e7526b9528560a04d10669"
+    },
+    {
+     "pose": "carrying-box",
+     "file": "07-dark-shadow/carrying-box.webp",
+     "bytes": 19292,
+     "sha256": "ccb69706f0e37650a43ac8f290e867f60394d5d50e3f418a072eff69daa0cfb7"
+    },
+    {
+     "pose": "pointing-at-screen",
+     "file": "07-dark-shadow/pointing-at-screen.webp",
+     "bytes": 26576,
+     "sha256": "61d546391ca4517d0169f4bf3e6b5647630611df18e1aed89d57c502eb6f507b"
+    },
+    {
+     "pose": "holding-credit-card",
+     "file": "07-dark-shadow/holding-credit-card.webp",
+     "bytes": 24526,
+     "sha256": "daac4edb480b57d770fb5b8b6c7dd84a5be972413b281be961eec85e1f632fa8"
+    },
+    {
+     "pose": "holding-clock",
+     "file": "07-dark-shadow/holding-clock.webp",
+     "bytes": 22580,
+     "sha256": "33b6f8b2158e855609c221308bb0182cf4ca417b058d0f2f939499439fe76ef3"
+    },
+    {
+     "pose": "holding-checkmark",
+     "file": "07-dark-shadow/holding-checkmark.webp",
+     "bytes": 26012,
+     "sha256": "7286d0db548170d1d354c3e93584f9918ee36c87f7380d77b776a6794a792884"
+    },
+    {
+     "pose": "holding-x-sign",
+     "file": "07-dark-shadow/holding-x-sign.webp",
+     "bytes": 26104,
+     "sha256": "a5056b31a8a6be5255d8abf4b8c3c71617fae8fe00efc4d695d88824a6190a2e"
+    },
+    {
+     "pose": "sitting-thinking",
+     "file": "07-dark-shadow/sitting-thinking.webp",
+     "bytes": 19690,
+     "sha256": "8e630ff52b2d71869535e454dad7328563c954e457ea74d0d176b70ab639ea3f"
+    }
+   ],
+   "pose_count": 50,
+   "png_bytes": 4663603,
+   "webp_bytes": 1155550
+  },
+  "08-hoodie-cap": {
+   "skill_folder": "08_hoodie-and-cap",
+   "poses": [
+    {
+     "pose": "welcome",
+     "file": "08-hoodie-cap/welcome.webp",
+     "bytes": 39086,
+     "sha256": "6d761f97dfc6ab0180f9a2f110728e1042e2751f00d53e892e2039b07523a620"
+    },
+    {
+     "pose": "point-left",
+     "file": "08-hoodie-cap/point-left.webp",
+     "bytes": 37738,
+     "sha256": "39cd6c18ec62d40644bd7d7b47a41362ec30f1cd696001a3085b78e60116c01a"
+    },
+    {
+     "pose": "present-right",
+     "file": "08-hoodie-cap/present-right.webp",
+     "bytes": 37746,
+     "sha256": "ec3bd58adbc7bd0df2dff0329e9fdb7be63c142586a3d7e03b6bece6349a6703"
+    },
+    {
+     "pose": "think",
+     "file": "08-hoodie-cap/think.webp",
+     "bytes": 29562,
+     "sha256": "21d5862ad4542f368cea1c0558fd1b88bb2151d47fcbfecba3bad32dcef4b9b7"
+    },
+    {
+     "pose": "compare",
+     "file": "08-hoodie-cap/compare.webp",
+     "bytes": 39832,
+     "sha256": "7dfc1ecd55e42f32080df3e4fedc2863fa953016aaefaadc8b254c0c373eaddc"
+    },
+    {
+     "pose": "thumbs-up",
+     "file": "08-hoodie-cap/thumbs-up.webp",
+     "bytes": 38436,
+     "sha256": "858d8455d9cae217ab8a4112d79142f823eb32c9c89c146668ed58b893a41b42"
+    },
+    {
+     "pose": "shocked",
+     "file": "08-hoodie-cap/shocked.webp",
+     "bytes": 28220,
+     "sha256": "704957cb02693a81a75afb9fca8b0667b2c9a8f47070a23a9495eb616b80d40d"
+    },
+    {
+     "pose": "warning-stop",
+     "file": "08-hoodie-cap/warning-stop.webp",
+     "bytes": 28124,
+     "sha256": "2a492dabedeabdc794a34742faed96c1fdee78a91182d54de62eef8b2fdcf04a"
+    },
+    {
+     "pose": "holding-phone",
+     "file": "08-hoodie-cap/holding-phone.webp",
+     "bytes": 32152,
+     "sha256": "9705f8413c213592775258545228faf10e5b8747706bd7301f2d287f9b46b863"
+    },
+    {
+     "pose": "celebrating",
+     "file": "08-hoodie-cap/celebrating.webp",
+     "bytes": 30700,
+     "sha256": "a1ecc2e27fd7942f8d22f0f46426b607337e03e5284edb53cb7344a734d9adbd"
+    },
+    {
+     "pose": "sad-defeated",
+     "file": "08-hoodie-cap/sad-defeated.webp",
+     "bytes": 25796,
+     "sha256": "f4a8fbf2bc04830e57cb8dee4909427ca84672711e673b304ffdaabe40e831de"
+    },
+    {
+     "pose": "magnifying-glass",
+     "file": "08-hoodie-cap/magnifying-glass.webp",
+     "bytes": 33142,
+     "sha256": "4eefdf26e89780ecccc9adb63cea669f27eac145984a95b487ec9a553cfd3051"
+    },
+    {
+     "pose": "pointing-up",
+     "file": "08-hoodie-cap/pointing-up.webp",
+     "bytes": 40966,
+     "sha256": "97a27980fbea4f57e088b924310323450ca8c90b1409b754594be0de1ad6c698"
+    },
+    {
+     "pose": "pointing-down",
+     "file": "08-hoodie-cap/pointing-down.webp",
+     "bytes": 40574,
+     "sha256": "1e4fd4fa404f21684cd235322d6a734c2ffb9520ab5f1938d61b337cd11d58b5"
+    },
+    {
+     "pose": "shrugging",
+     "file": "08-hoodie-cap/shrugging.webp",
+     "bytes": 41538,
+     "sha256": "c7e64059a77eb0ffc74fe8ba4864967aa269265469d175a334d2bcfb6b51636f"
+    },
+    {
+     "pose": "facepalm",
+     "file": "08-hoodie-cap/facepalm.webp",
+     "bytes": 33772,
+     "sha256": "7c1727846b5dee7ba5544f75144e28d919953417821e8ee19de7d65d861a0c8a"
+    },
+    {
+     "pose": "thumbs-down",
+     "file": "08-hoodie-cap/thumbs-down.webp",
+     "bytes": 38406,
+     "sha256": "2ab289c0936b79ed33c8bf9052cf27293e334578d3c3325bf95f247743ff8dab"
+    },
+    {
+     "pose": "clapping",
+     "file": "08-hoodie-cap/clapping.webp",
+     "bytes": 36878,
+     "sha256": "e6965cf7fe63985bf23c9c21feff3b2f86d7c5e8c2999baa838080f023626be5"
+    },
+    {
+     "pose": "praying-please",
+     "file": "08-hoodie-cap/praying-please.webp",
+     "bytes": 32108,
+     "sha256": "bbce75b7ae3db431937a5e8c697388a9a40867f046c49272b51a091bc9f180eb"
+    },
+    {
+     "pose": "angry-fist",
+     "file": "08-hoodie-cap/angry-fist.webp",
+     "bytes": 40664,
+     "sha256": "da3e311b2581d57aa73235bb6003e6211b27381a209c9d912eaffbf699ad8c1b"
+    },
+    {
+     "pose": "scared-hiding",
+     "file": "08-hoodie-cap/scared-hiding.webp",
+     "bytes": 35836,
+     "sha256": "1c5f4edef71a49d4af2a24df42ab87836bcd61bae1516492f60cf700186334f3"
+    },
+    {
+     "pose": "confused-scratch",
+     "file": "08-hoodie-cap/confused-scratch.webp",
+     "bytes": 33028,
+     "sha256": "d970170e8eb53d161cf8adc1b1a9c8295cf3b76c6b4583281d2ba02039ea0654"
+    },
+    {
+     "pose": "idea-lightbulb",
+     "file": "08-hoodie-cap/idea-lightbulb.webp",
+     "bytes": 45880,
+     "sha256": "33376c4ef303f49666a0fc4eb180a20cffbe5bd1ad522157b380b827d58ee1e9"
+    },
+    {
+     "pose": "typing-laptop",
+     "file": "08-hoodie-cap/typing-laptop.webp",
+     "bytes": 38254,
+     "sha256": "46073a67ac512db8cc3460034db3947203ed0ec21a3d53afd28538cae12a8326"
+    },
+    {
+     "pose": "holding-money",
+     "file": "08-hoodie-cap/holding-money.webp",
+     "bytes": 45592,
+     "sha256": "347d8c5ffbda6c1bfe13995602802a1677b2592ff4cb4fb0e4e10ef88216e63b"
+    },
+    {
+     "pose": "holding-key",
+     "file": "08-hoodie-cap/holding-key.webp",
+     "bytes": 49236,
+     "sha256": "1d9f93c67a956e7ce805cbbd49ea3a20537b99460615036dd60b5c39285d0474"
+    },
+    {
+     "pose": "holding-shield",
+     "file": "08-hoodie-cap/holding-shield.webp",
+     "bytes": 37826,
+     "sha256": "fe669a434a5914693398735428ea55156126da296674964fc2f89cf514881fe4"
+    },
+    {
+     "pose": "holding-book",
+     "file": "08-hoodie-cap/holding-book.webp",
+     "bytes": 39256,
+     "sha256": "90f69ef0d061f1660554bc21eb1c2425754a3e37aca11f7e777204cc104eca6d"
+    },
+    {
+     "pose": "holding-mic",
+     "file": "08-hoodie-cap/holding-mic.webp",
+     "bytes": 41168,
+     "sha256": "1f80ab3456bc4ebe00e8cfcb8ef031c83ac27291cdb4edae0c9edfb0cc50279f"
+    },
+    {
+     "pose": "wearing-headphones",
+     "file": "08-hoodie-cap/wearing-headphones.webp",
+     "bytes": 37426,
+     "sha256": "331abf9bc7f4fe27c1e4d3400ec8f9a2fe0282d70d9dd0da9ed2e274c41ae215"
+    },
+    {
+     "pose": "drinking-coffee",
+     "file": "08-hoodie-cap/drinking-coffee.webp",
+     "bytes": 30908,
+     "sha256": "454f8f3ca098df0e1d876172dc37c80221cca51fa1c9f45c96cbcf8e5ee07f33"
+    },
+    {
+     "pose": "sleeping",
+     "file": "08-hoodie-cap/sleeping.webp",
+     "bytes": 25888,
+     "sha256": "ad370fd310ff160b039651fb93343bd04f90ec0e3a77450916ea18d772680025"
+    },
+    {
+     "pose": "running",
+     "file": "08-hoodie-cap/running.webp",
+     "bytes": 36116,
+     "sha256": "9f5e836c568af1bf07f286e75e7a5734d2d0bdccccd51afd68b0135432c90333"
+    },
+    {
+     "pose": "jumping",
+     "file": "08-hoodie-cap/jumping.webp",
+     "bytes": 41290,
+     "sha256": "35826ae2454c2e19d7af5d3b809fce1e78342a286a65eba30a60d70b49175096"
+    },
+    {
+     "pose": "arms-crossed",
+     "file": "08-hoodie-cap/arms-crossed.webp",
+     "bytes": 29720,
+     "sha256": "18ae591e343be59bcc3d415888b52d73228a7b2d44734721e64fd2e378a80141"
+    },
+    {
+     "pose": "hands-on-hips",
+     "file": "08-hoodie-cap/hands-on-hips.webp",
+     "bytes": 34624,
+     "sha256": "69dee5517205017fe4b5f8ac0eec05f8a282ba20d7c5c78ee13fc848cc26ac6f"
+    },
+    {
+     "pose": "bowing",
+     "file": "08-hoodie-cap/bowing.webp",
+     "bytes": 32086,
+     "sha256": "3412aefd5e56ae4dcdc5f7285d43bdf8cc917e89e03d930587a7d24e05ce5090"
+    },
+    {
+     "pose": "waving-goodbye",
+     "file": "08-hoodie-cap/waving-goodbye.webp",
+     "bytes": 39610,
+     "sha256": "2543f1864e8424499a5b18d4b4725acc70bee05e6225b30279bcbf31a066c170"
+    },
+    {
+     "pose": "counting-fingers",
+     "file": "08-hoodie-cap/counting-fingers.webp",
+     "bytes": 33680,
+     "sha256": "b3d30947e63fbfb47a21ea2e9897d0950b896b1b9bc5686781aa9ff0b2e4b968"
+    },
+    {
+     "pose": "whispering",
+     "file": "08-hoodie-cap/whispering.webp",
+     "bytes": 31680,
+     "sha256": "a6306dc424fa7783a0ce3d979a172afd3bb4d89c70ddff4a8270f8d222a5a4d0"
+    },
+    {
+     "pose": "shouting-megaphone",
+     "file": "08-hoodie-cap/shouting-megaphone.webp",
+     "bytes": 43926,
+     "sha256": "7754320121554fff7a343e00d8d7e40a664ec23c3acf3baf1e15dbb8591ad438"
+    },
+    {
+     "pose": "binoculars",
+     "file": "08-hoodie-cap/binoculars.webp",
+     "bytes": 35088,
+     "sha256": "3ef031f5a947b06766bfe00a5945c827ec5063f523cf59c17b0800a769915e25"
+    },
+    {
+     "pose": "holding-umbrella",
+     "file": "08-hoodie-cap/holding-umbrella.webp",
+     "bytes": 46280,
+     "sha256": "34a24be654b103ffd18224960398fbc9a481a97d83741ab8d37813bc7a3b715a"
+    },
+    {
+     "pose": "carrying-box",
+     "file": "08-hoodie-cap/carrying-box.webp",
+     "bytes": 35364,
+     "sha256": "90d46d18fb10da3cf014d2ced2181cc0a2b450f4ac29bd0a11f993a43f491d9c"
+    },
+    {
+     "pose": "pointing-at-screen",
+     "file": "08-hoodie-cap/pointing-at-screen.webp",
+     "bytes": 46362,
+     "sha256": "49b97636afe20dd5f4b8b15ef7a2baf939dd6492ccf522ca934c311b87885ddb"
+    },
+    {
+     "pose": "holding-credit-card",
+     "file": "08-hoodie-cap/holding-credit-card.webp",
+     "bytes": 39594,
+     "sha256": "e78fbd5010e81d34451fc90745e9e0a8e9ced7d22a6b8130b56b9b19ee7c64b1"
+    },
+    {
+     "pose": "holding-clock",
+     "file": "08-hoodie-cap/holding-clock.webp",
+     "bytes": 35058,
+     "sha256": "73b236c53dfc4570e76212d4d0eb009961d045e8c37ced22b692eb5134307049"
+    },
+    {
+     "pose": "holding-checkmark",
+     "file": "08-hoodie-cap/holding-checkmark.webp",
+     "bytes": 37028,
+     "sha256": "3c6961a82f131142508a2bd60e554755acf90363843e670c4dd6b4f1516abb64"
+    },
+    {
+     "pose": "holding-x-sign",
+     "file": "08-hoodie-cap/holding-x-sign.webp",
+     "bytes": 34692,
+     "sha256": "b305ff4cf845f3e46b2bb4d7e6b5db4bb1cb3051de3114c2bf9961392de20b43"
+    },
+    {
+     "pose": "sitting-thinking",
+     "file": "08-hoodie-cap/sitting-thinking.webp",
+     "bytes": 28392,
+     "sha256": "62b77e24d494b19c008afdc9891c569ca86c6a439e44fff8c04265078fbb2e74"
+    }
+   ],
+   "pose_count": 50,
+   "png_bytes": 7623843,
+   "webp_bytes": 1826328
+  },
+  "09-finance-blue-tie": {
+   "skill_folder": "09_finance-blue-tie",
+   "poses": [
+    {
+     "pose": "welcome",
+     "file": "09-finance-blue-tie/welcome.webp",
+     "bytes": 35180,
+     "sha256": "d87837d6f83605b7e1dc813e7018eef8e56b7025fc0e109e180d0fa337584e5f"
+    },
+    {
+     "pose": "point-left",
+     "file": "09-finance-blue-tie/point-left.webp",
+     "bytes": 29930,
+     "sha256": "8789112928cdd48b79387217e75c1c3aa148beb8243b4ec73a6231c07d119830"
+    },
+    {
+     "pose": "present-right",
+     "file": "09-finance-blue-tie/present-right.webp",
+     "bytes": 33222,
+     "sha256": "ce65541c99a0178a068251ac934dc1140c5bb06e681abbd6bfea04171da42a03"
+    },
+    {
+     "pose": "think",
+     "file": "09-finance-blue-tie/think.webp",
+     "bytes": 29320,
+     "sha256": "d9400ce0d57f385922903b77c6e13b74bd758bb372bc3581764a20d9f765f431"
+    },
+    {
+     "pose": "compare",
+     "file": "09-finance-blue-tie/compare.webp",
+     "bytes": 34698,
+     "sha256": "0b861762f9ab5164a3df698285fa872ad1ac0b1cbb5027a1e5b34e45b1e69772"
+    },
+    {
+     "pose": "chart-demo",
+     "file": "09-finance-blue-tie/chart-demo.webp",
+     "bytes": 40046,
+     "sha256": "cdd03994a729d489689a57590ec410ed8af50fbfdc3bd47a671833dc7689ad69"
+    },
+    {
+     "pose": "shocked",
+     "file": "09-finance-blue-tie/shocked.webp",
+     "bytes": 31588,
+     "sha256": "cc0431386b882c2520bbfdaeacfa96d0150a354a5ebd26691fad40c1a05a3402"
+    },
+    {
+     "pose": "warning-stop",
+     "file": "09-finance-blue-tie/warning-stop.webp",
+     "bytes": 33078,
+     "sha256": "6d1adb85a4e202cdd9bfb4572fd452b45c29ef8f4a4748b9b37423c4b45598bf"
+    },
+    {
+     "pose": "holding-phone",
+     "file": "09-finance-blue-tie/holding-phone.webp",
+     "bytes": 35644,
+     "sha256": "7ea6bdadeafd7317b13deddd9a1b221ee6bfbb76b89c232252d50d632a1dc697"
+    },
+    {
+     "pose": "celebrating",
+     "file": "09-finance-blue-tie/celebrating.webp",
+     "bytes": 36304,
+     "sha256": "2e311c608a4d793817b8d58b81a2f9eb39901c1a0ed9039dc0bb9f7c336ba976"
+    },
+    {
+     "pose": "sad-defeated",
+     "file": "09-finance-blue-tie/sad-defeated.webp",
+     "bytes": 30376,
+     "sha256": "b5970e7b73006a4054fe7c3c2e6259bdc09c340938533029422eb085cf5fdae8"
+    },
+    {
+     "pose": "magnifying-glass",
+     "file": "09-finance-blue-tie/magnifying-glass.webp",
+     "bytes": 36030,
+     "sha256": "5296fa84b46f591c9e22c5b7b5503def037dc2a9be46cb0a255cb06eac75dfb5"
+    },
+    {
+     "pose": "pointing-up",
+     "file": "09-finance-blue-tie/pointing-up.webp",
+     "bytes": 34076,
+     "sha256": "a1567cfbd21838120ea38dced92e64ef021c980711cb6a9886dd8544367bb1e1"
+    },
+    {
+     "pose": "pointing-down",
+     "file": "09-finance-blue-tie/pointing-down.webp",
+     "bytes": 34834,
+     "sha256": "8f70a05410cdf2099ceed31ddcf3a1afb0efbb7720edafb9f9f06edf0545d0a0"
+    },
+    {
+     "pose": "shrugging",
+     "file": "09-finance-blue-tie/shrugging.webp",
+     "bytes": 36276,
+     "sha256": "cf5ca9bc689a3281818320840c02656bf84eaad82bbea973330ff808bbd72279"
+    },
+    {
+     "pose": "facepalm",
+     "file": "09-finance-blue-tie/facepalm.webp",
+     "bytes": 30398,
+     "sha256": "5bdb4ac9c8e679c48d249e3619964e44484aebf70ca33d3a067df8841be01b72"
+    },
+    {
+     "pose": "thumbs-down",
+     "file": "09-finance-blue-tie/thumbs-down.webp",
+     "bytes": 32142,
+     "sha256": "7bb724b9b4c77e935e908b877517b540fb4f6cde5e1cb84e95546db328934f63"
+    },
+    {
+     "pose": "clapping",
+     "file": "09-finance-blue-tie/clapping.webp",
+     "bytes": 31254,
+     "sha256": "0d48928d54353ff310b326ddcc13b109a451d5f9254336cabcfd245b4430df26"
+    },
+    {
+     "pose": "praying-please",
+     "file": "09-finance-blue-tie/praying-please.webp",
+     "bytes": 30848,
+     "sha256": "12ab50f43d3eb2b8fa8991d935f75eefd886e40a6699475325cc9362bcf5bc66"
+    },
+    {
+     "pose": "angry-fist",
+     "file": "09-finance-blue-tie/angry-fist.webp",
+     "bytes": 37052,
+     "sha256": "0a003513ed556a6bd85418f45bba18a349da8b6ae8c85e8d693b0fa144194503"
+    },
+    {
+     "pose": "scared-hiding",
+     "file": "09-finance-blue-tie/scared-hiding.webp",
+     "bytes": 32742,
+     "sha256": "b903f5cdd839bc9df5fe611715e6958f107be8de5b47bf43e9bee7cebbc9e886"
+    },
+    {
+     "pose": "confused-scratch",
+     "file": "09-finance-blue-tie/confused-scratch.webp",
+     "bytes": 33856,
+     "sha256": "d51926ae060923471c3fb93bb84d65148e7f27ae6a7f42872a6dcf00712a4bf3"
+    },
+    {
+     "pose": "idea-lightbulb",
+     "file": "09-finance-blue-tie/idea-lightbulb.webp",
+     "bytes": 42792,
+     "sha256": "35723bf73b4a88b8bab8340a69e811ab5004ccb4072d9f3c4e4b03bc278970d6"
+    },
+    {
+     "pose": "typing-laptop",
+     "file": "09-finance-blue-tie/typing-laptop.webp",
+     "bytes": 34924,
+     "sha256": "628b0580a39d6a28eeea879879701d3edc17d9c8415bae9d3342bf18788da800"
+    },
+    {
+     "pose": "holding-money",
+     "file": "09-finance-blue-tie/holding-money.webp",
+     "bytes": 41920,
+     "sha256": "cd191731f370710ded47c93a477327eaab5413d2da87f705d9c89ba729f7131f"
+    },
+    {
+     "pose": "holding-key",
+     "file": "09-finance-blue-tie/holding-key.webp",
+     "bytes": 39558,
+     "sha256": "0ad6eb9c545516eea68c273ac5251a8e84abf21a205377a6c3857af74f4a8912"
+    },
+    {
+     "pose": "holding-shield",
+     "file": "09-finance-blue-tie/holding-shield.webp",
+     "bytes": 29030,
+     "sha256": "6ad93c1b79b97e1b244fb859380e2dd4675b3f7de6550edaa13fc074bc08a90f"
+    },
+    {
+     "pose": "holding-book",
+     "file": "09-finance-blue-tie/holding-book.webp",
+     "bytes": 30230,
+     "sha256": "cb95b77019c0bd3741d7ab016176aa2873f5528cad217c51c11c8cc12e551c66"
+    },
+    {
+     "pose": "holding-mic",
+     "file": "09-finance-blue-tie/holding-mic.webp",
+     "bytes": 34150,
+     "sha256": "2b92553e65735ae7ccad38eee286b954b1b1dcb4da886611b16f9dda4e6d8f7f"
+    },
+    {
+     "pose": "wearing-headphones",
+     "file": "09-finance-blue-tie/wearing-headphones.webp",
+     "bytes": 38010,
+     "sha256": "d423f3b8e91d3631f7927677d77099fed12e6e3286fa63b530786d0f771b8c09"
+    },
+    {
+     "pose": "drinking-coffee",
+     "file": "09-finance-blue-tie/drinking-coffee.webp",
+     "bytes": 32246,
+     "sha256": "f92e85ca62fab5b84cbc11e75917bb54f2408d57fb02bcd9c225c8189a946a8d"
+    },
+    {
+     "pose": "sleeping",
+     "file": "09-finance-blue-tie/sleeping.webp",
+     "bytes": 21922,
+     "sha256": "0b85565a37b9027277830da098636a6b45d8afc4196675ff444a25554577b93d"
+    },
+    {
+     "pose": "running",
+     "file": "09-finance-blue-tie/running.webp",
+     "bytes": 32150,
+     "sha256": "976c59c3724f1871502f8aeb63fed29d38375d51ca9e9e6050239e76f01c8d92"
+    },
+    {
+     "pose": "jumping",
+     "file": "09-finance-blue-tie/jumping.webp",
+     "bytes": 32600,
+     "sha256": "f884800f2ee09bb7a242d21202f5161a33079df930a33f9b07607793cb24809e"
+    },
+    {
+     "pose": "arms-crossed",
+     "file": "09-finance-blue-tie/arms-crossed.webp",
+     "bytes": 30098,
+     "sha256": "bdb814c05381e4c43ecc47be04c3bafc2980f1252214f50ed73aad8e79985e95"
+    },
+    {
+     "pose": "hands-on-hips",
+     "file": "09-finance-blue-tie/hands-on-hips.webp",
+     "bytes": 32234,
+     "sha256": "4445ddd7b70884ada8427c9ce2653a72baa07490d9847149f21a1b07e45f72ca"
+    },
+    {
+     "pose": "bowing",
+     "file": "09-finance-blue-tie/bowing.webp",
+     "bytes": 27182,
+     "sha256": "83f6f44889f62155e4a7f3a681530f4c26d20451e44140d8871df4bf4979ee88"
+    },
+    {
+     "pose": "waving-goodbye",
+     "file": "09-finance-blue-tie/waving-goodbye.webp",
+     "bytes": 34558,
+     "sha256": "16f884175dc82293ea4a39c45514d2b281c83f866f02d21bc3a1775adba50fe5"
+    },
+    {
+     "pose": "counting-fingers",
+     "file": "09-finance-blue-tie/counting-fingers.webp",
+     "bytes": 33040,
+     "sha256": "cf95410750352c612b681aee40a28f72b0257c18fe9ccd35e15d1714a78f5076"
+    },
+    {
+     "pose": "whispering",
+     "file": "09-finance-blue-tie/whispering.webp",
+     "bytes": 32542,
+     "sha256": "42ebd4bbaaaccde6a5d9df04409c3f2b7099d386739b929ba153599c121f3c50"
+    },
+    {
+     "pose": "shouting-megaphone",
+     "file": "09-finance-blue-tie/shouting-megaphone.webp",
+     "bytes": 38046,
+     "sha256": "acbb1a7e82cd4df893e30c699431db452ccc21fc247a8b9cfd19f0c923690f47"
+    },
+    {
+     "pose": "binoculars",
+     "file": "09-finance-blue-tie/binoculars.webp",
+     "bytes": 31420,
+     "sha256": "62371888dddd835c0b3fe6b8872855b44324311cb02556538fba807d9b17ed00"
+    },
+    {
+     "pose": "holding-umbrella",
+     "file": "09-finance-blue-tie/holding-umbrella.webp",
+     "bytes": 43918,
+     "sha256": "4bf7d09c8d4e046eed4fc153e10bf71e7f775d7fd8584251527798a475599df9"
+    },
+    {
+     "pose": "carrying-box",
+     "file": "09-finance-blue-tie/carrying-box.webp",
+     "bytes": 27976,
+     "sha256": "b4e427bc7cd3f7ce10d476c2c8f7850cd49bf48d9809e9cd7b5d0c11c39cd794"
+    },
+    {
+     "pose": "pointing-at-screen",
+     "file": "09-finance-blue-tie/pointing-at-screen.webp",
+     "bytes": 49992,
+     "sha256": "50fdf9f45cb64aac833a1348b8344c4a07b673b7695619974b84742d010b8fbd"
+    },
+    {
+     "pose": "holding-credit-card",
+     "file": "09-finance-blue-tie/holding-credit-card.webp",
+     "bytes": 35344,
+     "sha256": "ff719eea21c4be2988c06ee9abbe046a725e38eea8550c2506aa3adf5db048df"
+    },
+    {
+     "pose": "holding-clock",
+     "file": "09-finance-blue-tie/holding-clock.webp",
+     "bytes": 27938,
+     "sha256": "9d8b8a34651e913bb6969eff62c9206622bb4f4737c3d4e31709bd13c31baeff"
+    },
+    {
+     "pose": "holding-checkmark",
+     "file": "09-finance-blue-tie/holding-checkmark.webp",
+     "bytes": 30278,
+     "sha256": "b84a16b0ac46a851dfadee506d454bdbee87423608460427e15b784b52a9c48d"
+    },
+    {
+     "pose": "holding-x-sign",
+     "file": "09-finance-blue-tie/holding-x-sign.webp",
+     "bytes": 28844,
+     "sha256": "48aee1b493749d68367458f27df56ed2937472224278b2c70d76f1e2f4cf89cd"
+    },
+    {
+     "pose": "sitting-thinking",
+     "file": "09-finance-blue-tie/sitting-thinking.webp",
+     "bytes": 30718,
+     "sha256": "76aa08e2ee898c4b71d25f8785dea5b887cdbf27b1f005391ad8d67921543377"
+    }
+   ],
+   "pose_count": 50,
+   "png_bytes": 6399474,
+   "webp_bytes": 1682554
+  },
+  "10-paper-gold-tie": {
+   "skill_folder": "10_paper-sketch-gold-tie",
+   "poses": [
+    {
+     "pose": "welcome",
+     "file": "10-paper-gold-tie/welcome.webp",
+     "bytes": 46570,
+     "sha256": "9d6001cfd5d369dabd1ec91e3c9ccd43a8ac8f7b8761a3a0d24dd109a86e8427"
+    },
+    {
+     "pose": "point-left",
+     "file": "10-paper-gold-tie/point-left.webp",
+     "bytes": 44428,
+     "sha256": "730ec9f990e658f4d5eccbd4406bdc3feaa17258e46b1e7ed17df1a242508e9d"
+    },
+    {
+     "pose": "present-right",
+     "file": "10-paper-gold-tie/present-right.webp",
+     "bytes": 45112,
+     "sha256": "2a48dff1379889eb798f753950b00fb22ec77431b98f724e2f5c3b4d5ed9dfd8"
+    },
+    {
+     "pose": "think",
+     "file": "10-paper-gold-tie/think.webp",
+     "bytes": 34900,
+     "sha256": "b3774efdb4fa4edb08fbbfabd24bdec9d9beacd7911eed1e400826b44c28bf5e"
+    },
+    {
+     "pose": "compare",
+     "file": "10-paper-gold-tie/compare.webp",
+     "bytes": 45038,
+     "sha256": "06eecab85be8621477f9a9e16bb359a872eca2e3e159938dfaf9725c4d866272"
+    },
+    {
+     "pose": "recap",
+     "file": "10-paper-gold-tie/recap.webp",
+     "bytes": 44956,
+     "sha256": "85d43c7c70b0a59ce2ace7d7712890dc615c101e6aea58b5e756dc37f4545c40"
+    },
+    {
+     "pose": "shocked",
+     "file": "10-paper-gold-tie/shocked.webp",
+     "bytes": 38046,
+     "sha256": "c527f85294503ace10b626a57da144efacf3d13ac7337e440fc42e65f088a133"
+    },
+    {
+     "pose": "warning-stop",
+     "file": "10-paper-gold-tie/warning-stop.webp",
+     "bytes": 45702,
+     "sha256": "950c33f76091a61cb2668a3cc4fbe92d1977c0727b73a43a880c26d1b9a94e21"
+    },
+    {
+     "pose": "holding-phone",
+     "file": "10-paper-gold-tie/holding-phone.webp",
+     "bytes": 41534,
+     "sha256": "c9a1d177096fad657cd84726ac435e19f24d33c6c9425c934d39eb82132a0b3e"
+    },
+    {
+     "pose": "celebrating",
+     "file": "10-paper-gold-tie/celebrating.webp",
+     "bytes": 44468,
+     "sha256": "e0658e329a796c4039a58c2870ac28641642659c1770186d71ed1e29b49b1b52"
+    },
+    {
+     "pose": "sad-defeated",
+     "file": "10-paper-gold-tie/sad-defeated.webp",
+     "bytes": 33282,
+     "sha256": "4e5c9f6119ea776e5327ca0b9c6890f0b79e34fcd9767fa7befba9452022f66a"
+    },
+    {
+     "pose": "magnifying-glass",
+     "file": "10-paper-gold-tie/magnifying-glass.webp",
+     "bytes": 44990,
+     "sha256": "8a17f28d793b382a357d6a948f7d47638e8c52f07c5d194205440a081ecb9c80"
+    },
+    {
+     "pose": "pointing-up",
+     "file": "10-paper-gold-tie/pointing-up.webp",
+     "bytes": 43482,
+     "sha256": "637a44a12e330b89ae4dd4402abd091cc7b4ff3949967b7cf6b55126275a8678"
+    },
+    {
+     "pose": "pointing-down",
+     "file": "10-paper-gold-tie/pointing-down.webp",
+     "bytes": 39436,
+     "sha256": "73ace0d64e995ee6fa40ef97c033448bf7881d81bdadec6f660cbf79f32a8e4b"
+    },
+    {
+     "pose": "shrugging",
+     "file": "10-paper-gold-tie/shrugging.webp",
+     "bytes": 42072,
+     "sha256": "6977c3c6f7fc00134922542a37fc701241eb1dbb10388d6b8e7b1e614f4a9e67"
+    },
+    {
+     "pose": "facepalm",
+     "file": "10-paper-gold-tie/facepalm.webp",
+     "bytes": 38920,
+     "sha256": "d25652c79ce387d1bf9edf05c62396220e81136a819068939cdbf3dd9b9db188"
+    },
+    {
+     "pose": "thumbs-down",
+     "file": "10-paper-gold-tie/thumbs-down.webp",
+     "bytes": 40612,
+     "sha256": "64f6967286f5f1cb845f29f3986099c410dec7612dd53164af4861f5dcf3c953"
+    },
+    {
+     "pose": "clapping",
+     "file": "10-paper-gold-tie/clapping.webp",
+     "bytes": 35702,
+     "sha256": "b59c9af3eebd966915562db92afca589d2086ffa4197c3b8259184bb8e1d6420"
+    },
+    {
+     "pose": "praying-please",
+     "file": "10-paper-gold-tie/praying-please.webp",
+     "bytes": 34644,
+     "sha256": "de64c8f1f62bab7e23c082b2b2c3e9b9a6c2d8ecda5bf2ae9d7408a877b96285"
+    },
+    {
+     "pose": "angry-fist",
+     "file": "10-paper-gold-tie/angry-fist.webp",
+     "bytes": 46026,
+     "sha256": "511a6010651eb4bc3cd251e0a02e97a74d0edda33db29ad7fc46ba7ab17ba6ab"
+    },
+    {
+     "pose": "scared-hiding",
+     "file": "10-paper-gold-tie/scared-hiding.webp",
+     "bytes": 37596,
+     "sha256": "1a3ebc77b4452c44c53e5fad3c3b1455ee7fb74d21286277794eaf2e252096b6"
+    },
+    {
+     "pose": "confused-scratch",
+     "file": "10-paper-gold-tie/confused-scratch.webp",
+     "bytes": 41444,
+     "sha256": "f49e0a608a951f5a2b13d53eed61ef696b98f4f4cccc7a9c2d5c6ab55231d9be"
+    },
+    {
+     "pose": "idea-lightbulb",
+     "file": "10-paper-gold-tie/idea-lightbulb.webp",
+     "bytes": 52316,
+     "sha256": "b5313d141865a243a55a588ab06bbd48a9e44129df8b90846a050d0cd349cc9c"
+    },
+    {
+     "pose": "typing-laptop",
+     "file": "10-paper-gold-tie/typing-laptop.webp",
+     "bytes": 37198,
+     "sha256": "0dc541ab8c13a69c173c56fd25439af09c1ef48ce05fc6185b22db6f371c66f6"
+    },
+    {
+     "pose": "holding-money",
+     "file": "10-paper-gold-tie/holding-money.webp",
+     "bytes": 50376,
+     "sha256": "b6c4ecdb5fcea2cd6cedcb897d01a522105928e5edad5b17da53f9b236b023ba"
+    },
+    {
+     "pose": "holding-key",
+     "file": "10-paper-gold-tie/holding-key.webp",
+     "bytes": 53896,
+     "sha256": "7dd4d31b70acf4ab05bd38c0113d26e8726b02449def0c28446301c266f7456d"
+    },
+    {
+     "pose": "holding-shield",
+     "file": "10-paper-gold-tie/holding-shield.webp",
+     "bytes": 37410,
+     "sha256": "48cc3f7c5ad3c6cdbd881629b33e3e068b0d3301e3b75098128ca6dcc3f93225"
+    },
+    {
+     "pose": "holding-book",
+     "file": "10-paper-gold-tie/holding-book.webp",
+     "bytes": 36578,
+     "sha256": "b6341cebdb4fa6f66cd48dff4ef8a487bfbf1acf918d5abd285ceadfbe4b7470"
+    },
+    {
+     "pose": "holding-mic",
+     "file": "10-paper-gold-tie/holding-mic.webp",
+     "bytes": 43662,
+     "sha256": "546db85841598f1ac032ef20d4ea8bd05761bc28bbfcdf10408e0607898b2cd6"
+    },
+    {
+     "pose": "wearing-headphones",
+     "file": "10-paper-gold-tie/wearing-headphones.webp",
+     "bytes": 46194,
+     "sha256": "c7507b28f0972be06afe78b1ddb0946ee23566c5e6c9dd1ac911d4bb83ccee48"
+    },
+    {
+     "pose": "drinking-coffee",
+     "file": "10-paper-gold-tie/drinking-coffee.webp",
+     "bytes": 42128,
+     "sha256": "eaff8f0281fe43178ff06e9d5a070f3618b69a4b3948d2aeddb97b1aa8626fc5"
+    },
+    {
+     "pose": "sleeping",
+     "file": "10-paper-gold-tie/sleeping.webp",
+     "bytes": 40798,
+     "sha256": "9cb4a36834ec2812f7a42e022b222531faeaec07be5bf001d0db6f38849a943d"
+    },
+    {
+     "pose": "running",
+     "file": "10-paper-gold-tie/running.webp",
+     "bytes": 46228,
+     "sha256": "20018f5c52aeaddf24a18704d1180549e7dfdac62c649699a4a3cebffc465772"
+    },
+    {
+     "pose": "jumping",
+     "file": "10-paper-gold-tie/jumping.webp",
+     "bytes": 47932,
+     "sha256": "6b9775e028639fb0a769de77f3c985d255b3c3d9fbdfdb791486258dd0dce06c"
+    },
+    {
+     "pose": "arms-crossed",
+     "file": "10-paper-gold-tie/arms-crossed.webp",
+     "bytes": 34274,
+     "sha256": "d450561fdd81ea62975126452645fc018c29440a9ac0d70e5848821c107a3c5a"
+    },
+    {
+     "pose": "hands-on-hips",
+     "file": "10-paper-gold-tie/hands-on-hips.webp",
+     "bytes": 40774,
+     "sha256": "7cf7291da4e4b0641dc43204e45585c1623655b4c3f06f91b9e0575b5c38ab45"
+    },
+    {
+     "pose": "bowing",
+     "file": "10-paper-gold-tie/bowing.webp",
+     "bytes": 31582,
+     "sha256": "b03335803420116b2f3791381146875f0163dd14233e1f572a5c3390193da801"
+    },
+    {
+     "pose": "waving-goodbye",
+     "file": "10-paper-gold-tie/waving-goodbye.webp",
+     "bytes": 43090,
+     "sha256": "ed30bd2f448d66e00997afc9e9664bb0b1991582b0efb1a1dcddd1054e656992"
+    },
+    {
+     "pose": "counting-fingers",
+     "file": "10-paper-gold-tie/counting-fingers.webp",
+     "bytes": 39012,
+     "sha256": "81a32fcc0742bd47fc63a8f6aef50cf1230bd8e90a20f89eda6b45c7a1908604"
+    },
+    {
+     "pose": "whispering",
+     "file": "10-paper-gold-tie/whispering.webp",
+     "bytes": 39164,
+     "sha256": "8881ca3eeae2fb461fe659c91ba2cb7762fbf1e1b43f3b4bb9f7a72f686f9c30"
+    },
+    {
+     "pose": "shouting-megaphone",
+     "file": "10-paper-gold-tie/shouting-megaphone.webp",
+     "bytes": 45360,
+     "sha256": "5684533b1655c7fdfb16c73b746352af41194cf9080c06661b1ef6049fa436d2"
+    },
+    {
+     "pose": "binoculars",
+     "file": "10-paper-gold-tie/binoculars.webp",
+     "bytes": 37058,
+     "sha256": "21449395e51bc9aac9a365abfe35b1f29fe592d7865fa8791751ce6af74d26c5"
+    },
+    {
+     "pose": "holding-umbrella",
+     "file": "10-paper-gold-tie/holding-umbrella.webp",
+     "bytes": 48138,
+     "sha256": "4fff42adf506778c0034d36e56945d4fe1d3430b91b8f09ca8b1d6850134b5aa"
+    },
+    {
+     "pose": "carrying-box",
+     "file": "10-paper-gold-tie/carrying-box.webp",
+     "bytes": 36944,
+     "sha256": "140fc36356372eb0e7782616e5d8ac53fde9313f50af86e0bf38945364f02b6b"
+    },
+    {
+     "pose": "pointing-at-screen",
+     "file": "10-paper-gold-tie/pointing-at-screen.webp",
+     "bytes": 49904,
+     "sha256": "eedf7aac343b69656bb5682c30fef3efc991747a76042049e92c421ad5404ea6"
+    },
+    {
+     "pose": "holding-credit-card",
+     "file": "10-paper-gold-tie/holding-credit-card.webp",
+     "bytes": 46210,
+     "sha256": "2984b9ae622fd533c65609ed67c6f98a11a0cacfd5005a6e6b085e4c0016aa10"
+    },
+    {
+     "pose": "holding-clock",
+     "file": "10-paper-gold-tie/holding-clock.webp",
+     "bytes": 46060,
+     "sha256": "3016bcce5dcb17a10293ca2037bf6675bb7f60beaf3d90f5abd15af52de9867f"
+    },
+    {
+     "pose": "holding-checkmark",
+     "file": "10-paper-gold-tie/holding-checkmark.webp",
+     "bytes": 53346,
+     "sha256": "1399cde404ec9d64c33febe23f8cff345978fa3f5c0f11b8e2d27cf52c157728"
+    },
+    {
+     "pose": "holding-x-sign",
+     "file": "10-paper-gold-tie/holding-x-sign.webp",
+     "bytes": 37702,
+     "sha256": "3938e46913ff375915febbae33ebd39e4ca197feb37feea924a6c088d6d6ae13"
+    },
+    {
+     "pose": "sitting-thinking",
+     "file": "10-paper-gold-tie/sitting-thinking.webp",
+     "bytes": 27852,
+     "sha256": "082275993133b5afa9a32fbd672e6ec66e3bcac59840395ac85e96c5990d820e"
+    }
+   ],
+   "pose_count": 50,
+   "png_bytes": 9881116,
+   "webp_bytes": 2100146
+  },
+  "11-mr-bean-meme": {
+   "skill_folder": "11_mr-bean",
+   "poses": [
+    {
+     "pose": "welcome",
+     "file": "11-mr-bean-meme/welcome.webp",
+     "bytes": 39466,
+     "sha256": "8671a562bdaa86ec97163ffacceb4bc05c543220173c707c0f50dcd89a601413"
+    },
+    {
+     "pose": "point-left",
+     "file": "11-mr-bean-meme/point-left.webp",
+     "bytes": 38696,
+     "sha256": "4be27a7bc076a0fef51611dd80fe80bb8e9bb78a04df8d21b96d9babc46e6db7"
+    },
+    {
+     "pose": "present-right",
+     "file": "11-mr-bean-meme/present-right.webp",
+     "bytes": 40986,
+     "sha256": "8c5e3ba54e83f190e3740c9e093bc4a2d487d2bf7d58812b7e5eb655b0dbd44b"
+    },
+    {
+     "pose": "think",
+     "file": "11-mr-bean-meme/think.webp",
+     "bytes": 33148,
+     "sha256": "d8ed8f145bc4ed88ba4f0d98f65978e8a9cc7f10363269b0c3a5e150df46a768"
+    },
+    {
+     "pose": "compare",
+     "file": "11-mr-bean-meme/compare.webp",
+     "bytes": 44520,
+     "sha256": "8416691f06b72fbf1944797767c53d175507702a72b523f456e7ad3ddaefc1db"
+    },
+    {
+     "pose": "comic-reveal",
+     "file": "11-mr-bean-meme/comic-reveal.webp",
+     "bytes": 40530,
+     "sha256": "94a64833838dbb97f5a792193382555a8487f65b161843c479eaa8109152c809"
+    },
+    {
+     "pose": "shocked",
+     "file": "11-mr-bean-meme/shocked.webp",
+     "bytes": 34902,
+     "sha256": "4e3542cddaf647e59269bdfaa13e528f206108687fcbe8540aa5c5bb4ebb5e5b"
+    },
+    {
+     "pose": "warning-stop",
+     "file": "11-mr-bean-meme/warning-stop.webp",
+     "bytes": 31596,
+     "sha256": "b119edf68e440914d4d04b98d40a36c965358642e600ee9828da614b7fb13c89"
+    },
+    {
+     "pose": "holding-phone",
+     "file": "11-mr-bean-meme/holding-phone.webp",
+     "bytes": 35732,
+     "sha256": "2b906dd79cb7302ff88a5f8973b4ea123dc5ff32b8d729cac48ca9f335f3f33a"
+    },
+    {
+     "pose": "celebrating",
+     "file": "11-mr-bean-meme/celebrating.webp",
+     "bytes": 43110,
+     "sha256": "363f177196ae52f93ec024012e56f127404d2ce1c5b21dc19077c6f0e4780fd2"
+    },
+    {
+     "pose": "sad-defeated",
+     "file": "11-mr-bean-meme/sad-defeated.webp",
+     "bytes": 35286,
+     "sha256": "803f3d16e79ab8ad915918079ff21ca3a48a65a7ca9041d2016ea818de3fff4a"
+    },
+    {
+     "pose": "magnifying-glass",
+     "file": "11-mr-bean-meme/magnifying-glass.webp",
+     "bytes": 42010,
+     "sha256": "868f3294574b0d2a1ca2018fbc7640348846f76c2b5b2370d784048bf18c7229"
+    },
+    {
+     "pose": "pointing-up",
+     "file": "11-mr-bean-meme/pointing-up.webp",
+     "bytes": 49654,
+     "sha256": "7388c0dcadecb30dae414c928759ae20d3f369e23dcba60eafab49e5a61beb2d"
+    },
+    {
+     "pose": "pointing-down",
+     "file": "11-mr-bean-meme/pointing-down.webp",
+     "bytes": 42110,
+     "sha256": "356d80ff264c5cde2e82d2352530a53c37bddbc7158c1f9ef0d0e9199b603691"
+    },
+    {
+     "pose": "shrugging",
+     "file": "11-mr-bean-meme/shrugging.webp",
+     "bytes": 52510,
+     "sha256": "27b894def4990d6146f41e02fc93272a89bc2fbaa893308d31783ea9ac0b0717"
+    },
+    {
+     "pose": "facepalm",
+     "file": "11-mr-bean-meme/facepalm.webp",
+     "bytes": 43368,
+     "sha256": "73377c2c9d0d47d757d61a4bd3f96cf9f18f6a61d9529de7fa686589365b5a6c"
+    },
+    {
+     "pose": "thumbs-down",
+     "file": "11-mr-bean-meme/thumbs-down.webp",
+     "bytes": 44732,
+     "sha256": "15cb16b8ccc51b97e1aedbd7645a689c58299949ce60ce5ced8ff46410a4bb5f"
+    },
+    {
+     "pose": "clapping",
+     "file": "11-mr-bean-meme/clapping.webp",
+     "bytes": 41084,
+     "sha256": "3b6bc8047b9a8664af3abd778767d5d0e9874a22af3563d62c64b9612bf99a34"
+    },
+    {
+     "pose": "praying-please",
+     "file": "11-mr-bean-meme/praying-please.webp",
+     "bytes": 44738,
+     "sha256": "ef080a8ca5474115169ea1cf4aab9bf1e313afe8a41fe6ef670207a2e6c6bc24"
+    },
+    {
+     "pose": "angry-fist",
+     "file": "11-mr-bean-meme/angry-fist.webp",
+     "bytes": 51354,
+     "sha256": "f9c52adbb9266fc6ee908b6be67bc923260a06487a412ddf1698d4fa2a546363"
+    },
+    {
+     "pose": "scared-hiding",
+     "file": "11-mr-bean-meme/scared-hiding.webp",
+     "bytes": 46554,
+     "sha256": "564a647c3169256584f79e80d4b349a3f0591fad14d64a0632478974f246e5fb"
+    },
+    {
+     "pose": "confused-scratch",
+     "file": "11-mr-bean-meme/confused-scratch.webp",
+     "bytes": 50246,
+     "sha256": "626ab61585fde8f34b84b1b2fa72d1b01a910da64d596d9db2e0c9e662c39b9a"
+    },
+    {
+     "pose": "idea-lightbulb",
+     "file": "11-mr-bean-meme/idea-lightbulb.webp",
+     "bytes": 56314,
+     "sha256": "01b76e1ab9026bf8efe4d09c332f17cf0ed85c965b4836349e1da91284d6aeae"
+    },
+    {
+     "pose": "typing-laptop",
+     "file": "11-mr-bean-meme/typing-laptop.webp",
+     "bytes": 37144,
+     "sha256": "ef3042f69ddc3806b196b4663e46b34e6035143682a61f0aa882f09e97dcc81f"
+    },
+    {
+     "pose": "holding-money",
+     "file": "11-mr-bean-meme/holding-money.webp",
+     "bytes": 52438,
+     "sha256": "13c0039c32b6d67db75447fd8bec495576e64c6981b952d797f3873ef7217fd9"
+    },
+    {
+     "pose": "holding-key",
+     "file": "11-mr-bean-meme/holding-key.webp",
+     "bytes": 52396,
+     "sha256": "16c17eb495c7e8ab44c54bc0300ec862f342b804291c76e0eef60734d2cd982b"
+    },
+    {
+     "pose": "holding-shield",
+     "file": "11-mr-bean-meme/holding-shield.webp",
+     "bytes": 42840,
+     "sha256": "e55897428a106753a68788845b3d40ee197c52b0aee33a5e36fa49f14ffaf3e6"
+    },
+    {
+     "pose": "holding-book",
+     "file": "11-mr-bean-meme/holding-book.webp",
+     "bytes": 41508,
+     "sha256": "79a85b1357676a3ee74fee2e6a3598169cd65e2dcad05b00fae108091c9d05b1"
+    },
+    {
+     "pose": "holding-mic",
+     "file": "11-mr-bean-meme/holding-mic.webp",
+     "bytes": 44354,
+     "sha256": "df43e64abbf9a5899e99f86c93af0a870a724a4db0dbf84ce87d410c2f622f74"
+    },
+    {
+     "pose": "wearing-headphones",
+     "file": "11-mr-bean-meme/wearing-headphones.webp",
+     "bytes": 47768,
+     "sha256": "e582d047b3997bf4d854de43ddff83d7d85b0fef0ebf7e77ab83220a5efebc3a"
+    },
+    {
+     "pose": "drinking-coffee",
+     "file": "11-mr-bean-meme/drinking-coffee.webp",
+     "bytes": 39006,
+     "sha256": "476c1033adbf841587a24bafd8a889d3192ea09991ad5745482b91a0b39deafc"
+    },
+    {
+     "pose": "sleeping",
+     "file": "11-mr-bean-meme/sleeping.webp",
+     "bytes": 35902,
+     "sha256": "ea83eb17cf6983cc29604da75013ca44817420bf8ebbf9c4199affd21272836d"
+    },
+    {
+     "pose": "running",
+     "file": "11-mr-bean-meme/running.webp",
+     "bytes": 40988,
+     "sha256": "76ba34c8989f9a17a6ed45eb3401cabc8803255909d1744ddb3d4e2c42c3b34b"
+    },
+    {
+     "pose": "jumping",
+     "file": "11-mr-bean-meme/jumping.webp",
+     "bytes": 46988,
+     "sha256": "cc5506edbc3ce9e0d8fb25ab03506c456b6d4041b34e9489cb90951a6996ef72"
+    },
+    {
+     "pose": "arms-crossed",
+     "file": "11-mr-bean-meme/arms-crossed.webp",
+     "bytes": 35736,
+     "sha256": "b22166deecde551214b673f3f73d1c9b1f0d53803363bb9f2a7cbea1f24c10ee"
+    },
+    {
+     "pose": "hands-on-hips",
+     "file": "11-mr-bean-meme/hands-on-hips.webp",
+     "bytes": 44382,
+     "sha256": "b71b19e58e9bcc4d961ed83e733a13645da85f4868862e8eaaed339a5a3ab52e"
+    },
+    {
+     "pose": "bowing",
+     "file": "11-mr-bean-meme/bowing.webp",
+     "bytes": 41222,
+     "sha256": "c90acca5160ce67ae202775456666aea65d2b506194c196060c63a18df65b43f"
+    },
+    {
+     "pose": "waving-goodbye",
+     "file": "11-mr-bean-meme/waving-goodbye.webp",
+     "bytes": 55632,
+     "sha256": "77d3a8181d2afb4c1e94e17d507ffb48b42699705db644e1a9376da806f0b58d"
+    },
+    {
+     "pose": "counting-fingers",
+     "file": "11-mr-bean-meme/counting-fingers.webp",
+     "bytes": 48120,
+     "sha256": "fef868e75914f4bffb4423cad5f56e0303cc64b872e446c9c9876a66cfc0de33"
+    },
+    {
+     "pose": "whispering",
+     "file": "11-mr-bean-meme/whispering.webp",
+     "bytes": 46068,
+     "sha256": "1889be6ac4cf7a338e714c97101d8e069722e4e2e067123dbb11eba556c2fbb2"
+    },
+    {
+     "pose": "shouting-megaphone",
+     "file": "11-mr-bean-meme/shouting-megaphone.webp",
+     "bytes": 54724,
+     "sha256": "36b342f94e6e2fe63489cfd70862f77da8b83920cdd74e7b41a914fb23f1cb83"
+    },
+    {
+     "pose": "binoculars",
+     "file": "11-mr-bean-meme/binoculars.webp",
+     "bytes": 45514,
+     "sha256": "fd71c51b0a9a60699c537f966771a3b082388c4370445471a7e4983a3d6ed788"
+    },
+    {
+     "pose": "holding-umbrella",
+     "file": "11-mr-bean-meme/holding-umbrella.webp",
+     "bytes": 51690,
+     "sha256": "8e87d328ae3250b2de6b79655390a968cda036ce85be64bafa5847372be1382d"
+    },
+    {
+     "pose": "carrying-box",
+     "file": "11-mr-bean-meme/carrying-box.webp",
+     "bytes": 31844,
+     "sha256": "a3fef8156fb7a3d32b55a367958a9ef1d40d2038c626e0cffee61e782dadf5a5"
+    },
+    {
+     "pose": "pointing-at-screen",
+     "file": "11-mr-bean-meme/pointing-at-screen.webp",
+     "bytes": 40182,
+     "sha256": "c1c07a54ad7bab4657c125ed2baf935e4c21d91b1db865cdc3dcc340f74af3b2"
+    },
+    {
+     "pose": "holding-credit-card",
+     "file": "11-mr-bean-meme/holding-credit-card.webp",
+     "bytes": 45890,
+     "sha256": "957632625375fb7be69bdce0e73c163793f1a7d3db469d20c33c5da90717d8cc"
+    },
+    {
+     "pose": "holding-clock",
+     "file": "11-mr-bean-meme/holding-clock.webp",
+     "bytes": 39264,
+     "sha256": "8119c9e47fea8444ff75259b2f7bbb47660a82750470cca020dfda321a1b0e24"
+    },
+    {
+     "pose": "holding-checkmark",
+     "file": "11-mr-bean-meme/holding-checkmark.webp",
+     "bytes": 34722,
+     "sha256": "bd4773f0e89d0d0bf2234c4a4bf42383d354939d12d3fa7022897db381ea66e6"
+    },
+    {
+     "pose": "holding-x-sign",
+     "file": "11-mr-bean-meme/holding-x-sign.webp",
+     "bytes": 43930,
+     "sha256": "b97fe409a56998f72010f888c0ab266426ed291135e510a56ee1f063b3dadcb7"
+    },
+    {
+     "pose": "sitting-thinking",
+     "file": "11-mr-bean-meme/sitting-thinking.webp",
+     "bytes": 39190,
+     "sha256": "e69592e86034b1ab4a5ac2d97382ecb3b3baefe9c466b131f329a61a26e8f7f1"
+    }
+   ],
+   "pose_count": 50,
+   "png_bytes": 14801086,
+   "webp_bytes": 2162088
+  }
+ },
+ "total_poses": 550,
+ "total_png_bytes": 87699964,
+ "total_webp_bytes": 19180662
+}
